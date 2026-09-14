@@ -1,0 +1,2639 @@
+[
+{
+  "model": "admin.logentry",
+  "pk": 1,
+  "fields": {
+    "action_time": "2026-09-13T07:34:57.995Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "faead3a2-b5f1-41bf-979e-de8d2508a62b",
+    "object_repr": "[Bể Bạt Tròn] snaptik.vn_7509861716490997000 (70.5s)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 2,
+  "fields": {
+    "action_time": "2026-09-13T07:34:57.995Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "da22c23e-a3c8-4551-b3bb-7b6940abb717",
+    "object_repr": "[Bể Bạt Tròn] Bê bơi cho bé (66.2s)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 3,
+  "fields": {
+    "action_time": "2026-09-13T07:34:57.995Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "8110332f-b3c7-4447-999a-4210baf0b87f",
+    "object_repr": "[Bể Bạt Tròn] Bể tắm (66.3s)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 4,
+  "fields": {
+    "action_time": "2026-09-13T07:34:57.995Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "906612c8-2933-484e-9e73-35cfa62a5cdf",
+    "object_repr": "[Bể Bạt Tròn] Bê bơi cho bé (66.2s)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 5,
+  "fields": {
+    "action_time": "2026-09-13T07:34:57.995Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "f2da1a85-998b-4586-9ab2-24f5e0e1cbc7",
+    "object_repr": "[Bể Bạt Tròn] snaptik.vn_7509861716490997000 (70.5s)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 6,
+  "fields": {
+    "action_time": "2026-09-13T07:50:29.827Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "c38fe831-1aa0-42f8-b4b5-60a0384383a0",
+    "object_repr": "[Bể Bạt Tròn] Crawl bể bạt nuôi lươn không bùn bạt xanh bộ đội - tiktok_nowm_178 (24.0s)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 7,
+  "fields": {
+    "action_time": "2026-09-13T07:50:29.827Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "e4d1acd0-431f-4d19-b5a1-a2de8733841f",
+    "object_repr": "[Bể Bạt Tròn] Crawl bể bạt nuôi lươn không bùn - tiktok_nowm_178 (24.0s)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 8,
+  "fields": {
+    "action_time": "2026-09-13T07:50:29.827Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "681b3cfc-9a49-43c2-8b38-7137ebc35823",
+    "object_repr": "[Bể Bạt Tròn] Crawl bể bạt nuôi lươn không bùn - tiktok_nowm_178 (24.0s)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 9,
+  "fields": {
+    "action_time": "2026-09-13T07:50:29.827Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "45b1ec04-6301-4e7a-844f-05078ae561bc",
+    "object_repr": "[Bể Bạt Tròn] Bê bơi cho bé (66.2s)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 10,
+  "fields": {
+    "action_time": "2026-09-13T07:50:29.827Z",
+    "user": 1,
+    "content_type": 8,
+    "object_id": "94f76573-8f2a-4be1-bc7f-87e0c87d8b75",
+    "object_repr": "[Bể Bạt Tròn] Bể tắm (66.3s)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$DbINOXM8cqwhIvStXR9lV0$g5P8ndM3vBDBBDgIoJSEwukklu3V7aZ7JvWzJcn0wIs=",
+    "last_login": "2026-09-13T07:23:10.196Z",
+    "is_superuser": true,
+    "username": "admin",
+    "first_name": "",
+    "last_name": "",
+    "email": "admin@bebat.local",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-09-13T07:11:42.467Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "vww97uhoiczgym767onnvdcbndv91c08",
+  "fields": {
+    "session_data": ".eJxVjEEOgjAQRe_StWmmrUwHl-45A5l2BosaSCisjHdXEha6_e-9_zI9b2vpt6pLP4q5GGdOv1vi_NBpB3Ln6TbbPE_rMia7K_ag1Xaz6PN6uH8HhWv51gEiKWJWgBaaNoRIOXqPqggs5GLIQIhDECBPeB68G4hTyITQOBbz_gCuFja5:1x5eYQ:EUa3c7sdywDFway_WIpcdujyUK_qfxHb8YFBM41atkY",
+    "expire_date": "2026-09-27T07:23:10.200Z"
+  }
+},
+{
+  "model": "core.dynamicconstant",
+  "pk": 1,
+  "fields": {
+    "created_at": "2026-09-13T07:41:22.052Z",
+    "updated_at": "2026-09-13T07:41:22.052Z",
+    "key": "BRAND_NAME",
+    "value": "Bể Bạt Trọng Trung",
+    "group": "BRAND",
+    "data_type": "STRING",
+    "description": "Tên thương hiệu xưởng xuất hiện trong kịch bản và tiêu đề video",
+    "is_active": true
+  }
+},
+{
+  "model": "core.dynamicconstant",
+  "pk": 2,
+  "fields": {
+    "created_at": "2026-09-13T07:41:22.069Z",
+    "updated_at": "2026-09-13T07:41:22.069Z",
+    "key": "BRAND_FULL_NAME",
+    "value": "Xưởng Bể Bạt Trọng Trung - Bạt PVC Thủy Sản Chuyên Nghiệp",
+    "group": "BRAND",
+    "data_type": "STRING",
+    "description": "Tên đầy đủ của xưởng bạt",
+    "is_active": true
+  }
+},
+{
+  "model": "core.dynamicconstant",
+  "pk": 3,
+  "fields": {
+    "created_at": "2026-09-13T07:41:22.074Z",
+    "updated_at": "2026-09-13T07:41:22.074Z",
+    "key": "BRAND_SLOGAN",
+    "value": "Bể bạt PVC 5 zem xanh bộ đội siêu bền - Lựa chọn số 1 của nhà nông làm giàu",
+    "group": "BRAND",
+    "data_type": "STRING",
+    "description": "Câu slogan thương hiệu",
+    "is_active": true
+  }
+},
+{
+  "model": "core.dynamicconstant",
+  "pk": 4,
+  "fields": {
+    "created_at": "2026-09-13T07:41:22.078Z",
+    "updated_at": "2026-09-13T07:41:22.078Z",
+    "key": "BRAND_CTA",
+    "value": "Bà con nhấp ngay tay vào giỏ hàng màu vàng ở góc dưới video để chọn kích thước và đặt mua trực tiếp từ xưởng Bể Bạt Trọng Trung nhé!",
+    "group": "BRAND",
+    "data_type": "STRING",
+    "description": "Lời kêu gọi hành động cuối video (Call to Action)",
+    "is_active": true
+  }
+},
+{
+  "model": "core.dynamicconstant",
+  "pk": 5,
+  "fields": {
+    "created_at": "2026-09-13T07:41:22.083Z",
+    "updated_at": "2026-09-13T07:41:22.083Z",
+    "key": "DEFAULT_THICKNESS",
+    "value": "5 zem (0.5mm)",
+    "group": "TECH",
+    "data_type": "STRING",
+    "description": "Độ dày tiêu chuẩn của bạt xưởng Trọng Trung (5 zem / 0.50mm)",
+    "is_active": true
+  }
+},
+{
+  "model": "core.dynamicconstant",
+  "pk": 6,
+  "fields": {
+    "created_at": "2026-09-13T07:41:22.087Z",
+    "updated_at": "2026-09-13T12:58:32.462Z",
+    "key": "THICKNESS_DESC",
+    "value": "Bạt PVC nguyên sinh 3 lớp độ dày 5 zem (0.5mm) xanh bộ đội, dẻo dai, chống thấm nước, chịu nắng mưa tốt 3-5 năm ngoài trời (không phóng đại)",
+    "group": "TECH",
+    "data_type": "STRING",
+    "description": "Mô tả chất liệu kỹ thuật của bạt PVC",
+    "is_active": true
+  }
+},
+{
+  "model": "core.dynamicconstant",
+  "pk": 7,
+  "fields": {
+    "created_at": "2026-09-13T07:41:22.090Z",
+    "updated_at": "2026-09-13T07:41:22.090Z",
+    "key": "GEMINI_API_KEY",
+    "value": "AQ.Ab8RN6LS_-sdNzbSSc2e-zpqexiDYs8GCaBMQhknhsPZCZgZHw",
+    "group": "API",
+    "data_type": "STRING",
+    "description": "Google Gemini API Key để tự động viết kịch bản video bán hàng",
+    "is_active": true
+  }
+},
+{
+  "model": "core.dynamicconstant",
+  "pk": 8,
+  "fields": {
+    "created_at": "2026-09-13T07:41:22.094Z",
+    "updated_at": "2026-09-13T07:41:22.094Z",
+    "key": "PEXELS_API_KEY",
+    "value": "",
+    "group": "API",
+    "data_type": "STRING",
+    "description": "Pexels API Key miễn phí (lấy tại pexels.com/api) để cào video sạch 4K không logo",
+    "is_active": true
+  }
+},
+{
+  "model": "core.dynamicconstant",
+  "pk": 9,
+  "fields": {
+    "created_at": "2026-09-13T07:41:22.097Z",
+    "updated_at": "2026-09-13T07:41:22.097Z",
+    "key": "DEFAULT_FLOW_DURATION",
+    "value": "40",
+    "group": "VIDEO",
+    "data_type": "INTEGER",
+    "description": "Thời lượng chuẩn của mỗi video trong Flow Đi Ngủ (giây)",
+    "is_active": true
+  }
+},
+{
+  "model": "core.dynamicconstant",
+  "pk": 10,
+  "fields": {
+    "created_at": "2026-09-13T07:41:22.101Z",
+    "updated_at": "2026-09-13T07:41:22.101Z",
+    "key": "DEFAULT_VOICE",
+    "value": "vi-VN-NamMinhNeural",
+    "group": "VIDEO",
+    "data_type": "STRING",
+    "description": "Giọng đọc AI mặc định (vi-VN-NamMinhNeural hoặc vi-VN-HoaiMyNeural)",
+    "is_active": true
+  }
+},
+{
+  "model": "core.dynamicconstant",
+  "pk": 11,
+  "fields": {
+    "created_at": "2026-09-13T07:41:22.105Z",
+    "updated_at": "2026-09-13T07:41:22.105Z",
+    "key": "CRAWL_KEYWORDS",
+    "value": "[\"bể bạt nuôi lươn không bùn\", \"nuôi ốc nhồi bể bạt\", \"bể bạt pvc 5 zem\", \"kỹ thuật nuôi cá bể bạt\", \"bể bạt trữ nước tưới tiêu\"]",
+    "group": "CRAWL",
+    "data_type": "JSON",
+    "description": "Danh sách từ khóa ngành hàng mặc định để máy tự động cào video",
+    "is_active": true
+  }
+},
+{
+  "model": "core.dynamicconstant",
+  "pk": 12,
+  "fields": {
+    "created_at": "2026-09-13T07:41:22.109Z",
+    "updated_at": "2026-09-13T12:58:32.439Z",
+    "key": "GENERAL_TOPICS",
+    "value": "[\"Xưởng Bể Bạt Trọng Trung: Bể bạt PVC 5 zem xanh bộ đội siêu bền nuôi lươn không bùn, ốc nhồi, cá tôm\", \"Nuôi thủy sản bể bạt PVC 5 zem: Tiết kiệm 70% chi phí so với xây hồ xi măng, lắp đặt nhanh 30 phút\", \"Bể bạt Trọng Trung độ dày 5 zem dẻo dai chịu nắng mưa 3-5 năm ngoài trời, van xả đáy thay nước cực nhàn\", \"Mô hình nuôi lươn không bùn và ốc nhồi bể bạt: Dễ làm giàu, kiểm soát mầm bệnh, vệ sinh bể nhanh gọn\", \"Xưởng Bể Bạt Trọng Trung nhận may ép nhiệt công nghiệp theo mọi kích thước yêu cầu, giao hàng tận nhà toàn quốc\", \"Tại sao bà con nên chọn bể bạt 5 zem thay vì hồ xi măng: Chi phí rẻ, dễ tháo dỡ di dời, không lo rạn nứt\"]",
+    "group": "BRAND",
+    "data_type": "JSON",
+    "description": "Danh sách các chủ đề kịch bản chung chung luân phiên khi không chọn sản phẩm cụ thể",
+    "is_active": true
+  }
+},
+{
+  "model": "core.dynamicconstant",
+  "pk": 13,
+  "fields": {
+    "created_at": "2026-09-13T07:44:36.171Z",
+    "updated_at": "2026-09-13T07:44:36.171Z",
+    "key": "CRAWL_VIDEO_SOURCES",
+    "value": "[\n  \"https://www.tiktok.com/@hotron_nuoitom/video/7582032921620385032\",\n  \"https://www.tiktok.com/@bebat.trongtrung/video/7382746483920112903\",\n  \"https://www.tiktok.com/@bat_nhua_thuy_san/video/7319482749102847238\",\n  \"https://www.tiktok.com/@nuoicathongminh/video/7298374829104827163\"\n]",
+    "group": "CRAWL",
+    "data_type": "JSON",
+    "description": "Danh sách các liên kết video/kênh TikTok nguồn mẫu cho ngành bể bạt nuôi thủy sản để hệ thống tự động cào về kho",
+    "is_active": true
+  }
+},
+{
+  "model": "core.dynamicconstant",
+  "pk": 14,
+  "fields": {
+    "created_at": "2026-09-13T07:47:42.488Z",
+    "updated_at": "2026-09-13T07:47:42.488Z",
+    "key": "MIN_SLICE_DURATION",
+    "value": "4.0",
+    "group": "VIDEO",
+    "data_type": "STRING",
+    "description": "Thời lượng tối thiểu của mỗi lát cắt (giây) - Đặt 4.0s để video không bị giật",
+    "is_active": true
+  }
+},
+{
+  "model": "core.dynamicconstant",
+  "pk": 15,
+  "fields": {
+    "created_at": "2026-09-13T07:47:42.494Z",
+    "updated_at": "2026-09-13T07:47:42.494Z",
+    "key": "MAX_SLICE_DURATION",
+    "value": "7.0",
+    "group": "VIDEO",
+    "data_type": "STRING",
+    "description": "Thời lượng tối đa của mỗi lát cắt (giây) - Đặt 7.0s để video mượt mà, chuyển cảnh êm",
+    "is_active": true
+  }
+},
+{
+  "model": "core.dynamicconstant",
+  "pk": 16,
+  "fields": {
+    "created_at": "2026-09-13T12:50:56.129Z",
+    "updated_at": "2026-09-13T12:50:56.129Z",
+    "key": "DEFAULT_COMPETITOR_CHANNEL",
+    "value": "https://www.tiktok.com/@tongkhobatluoiminhkhang",
+    "group": "CRAWL",
+    "data_type": "STRING",
+    "description": "Kênh TikTok đối thủ mặc định để cào video tham khảo",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "0058f5f1-05d9-4120-9891-0f7d1536d672",
+  "fields": {
+    "created_at": "2026-09-13T08:20:30.327Z",
+    "updated_at": "2026-09-13T08:20:30.327Z",
+    "title": "[Kênh đối thủ tongkhobatluoiminhkh] Clip tiktok_nowm_1789287622_4721",
+    "file": "inputs/tiktok_nowm_1789287622_4721.mp4",
+    "duration": 31.114448,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7341237345909280018",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "0418102e-abf2-4b7c-86b9-ff051c8f4454",
+  "fields": {
+    "created_at": "2026-09-14T02:43:08.752Z",
+    "updated_at": "2026-09-14T02:43:08.752Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7597766915792243988_1789353777_327",
+    "file": "inputs/tiktok_7597766915792243988_1789353777_327.mp4",
+    "duration": 58.083333,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7597766915792243988",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "071aee97-fc39-44bd-b503-9ea221d62439",
+  "fields": {
+    "created_at": "2026-09-14T02:42:48.670Z",
+    "updated_at": "2026-09-14T02:42:48.670Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7603717624022781205_1789353764_638",
+    "file": "inputs/tiktok_7603717624022781205_1789353764_638.mp4",
+    "duration": 19.0,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7603717624022781205",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "0d21c6c5-f8fe-49d6-b3b7-365c803bddeb",
+  "fields": {
+    "created_at": "2026-09-13T13:41:33.146Z",
+    "updated_at": "2026-09-13T13:41:33.146Z",
+    "title": "[Kênh đối thủ tongkhobatluoiminhkh] Clip tiktok_7446261050279808264_1789306878_129",
+    "file": "inputs/tiktok_7446261050279808264_1789306878_129.mp4",
+    "duration": 41.166667,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7446261050279808264",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "13d72fc5-d14c-4566-a521-3587c5dfa946",
+  "fields": {
+    "created_at": "2026-09-13T13:50:40.454Z",
+    "updated_at": "2026-09-13T13:50:40.454Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7677881588847365394_1789307433_424",
+    "file": "inputs/tiktok_7677881588847365394_1789307433_424.mp4",
+    "duration": 34.8,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7677881588847365394",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "17848528-3323-4f00-957f-050d2ca6bb09",
+  "fields": {
+    "created_at": "2026-09-14T02:41:13.535Z",
+    "updated_at": "2026-09-14T02:41:13.535Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7641884352279874836_1789353663_274",
+    "file": "inputs/tiktok_7641884352279874836_1789353663_274.mp4",
+    "duration": 25.6,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7641884352279874836",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "1b01400e-060d-49a9-b673-4b86d3938c35",
+  "fields": {
+    "created_at": "2026-09-14T02:41:03.363Z",
+    "updated_at": "2026-09-14T02:41:03.363Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7648230339663432981_1789353654_238",
+    "file": "inputs/tiktok_7648230339663432981_1789353654_238.mp4",
+    "duration": 51.4,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7648230339663432981",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "1ee07317-06ec-468a-afb0-c7e525c6c832",
+  "fields": {
+    "created_at": "2026-09-13T13:41:59.880Z",
+    "updated_at": "2026-09-13T13:41:59.880Z",
+    "title": "[Kênh đối thủ tongkhobatluoiminhkh] Clip tiktok_7683346261453442312_1789306909_477",
+    "file": "inputs/tiktok_7683346261453442312_1789306909_477.mp4",
+    "duration": 19.266667,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7683346261453442312",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "288ba738-0f47-4ce6-88e1-a2403c000be6",
+  "fields": {
+    "created_at": "2026-09-14T02:27:22.178Z",
+    "updated_at": "2026-09-14T02:27:22.178Z",
+    "title": "[Đối thủ @tongkhobatluoiminhkhang] Clip tiktok_7270865812699794693_1789352824_114",
+    "file": "inputs/tiktok_7270865812699794693_1789352824_114.mp4",
+    "duration": 116.166667,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7270865812699794693",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "2bdfb8be-0c2a-4d5c-bb0d-7d55f04c857c",
+  "fields": {
+    "created_at": "2026-09-14T02:30:17.702Z",
+    "updated_at": "2026-09-14T02:30:17.702Z",
+    "title": "[Đối thủ @tongkhobatluoiminhkhang] Clip tiktok_7337266981722230023_1789353014_263",
+    "file": "inputs/tiktok_7337266981722230023_1789353014_263.mp4",
+    "duration": 30.897564,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7337266981722230023",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "2ed83c62-7f6f-4eba-b9c1-965422bba300",
+  "fields": {
+    "created_at": "2026-09-13T13:50:11.097Z",
+    "updated_at": "2026-09-13T13:50:11.097Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7610737637892082965_1789307399_743",
+    "file": "inputs/tiktok_7610737637892082965_1789307399_743.mp4",
+    "duration": 47.433333,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7610737637892082965",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "314e2f92-868f-47a9-99a3-e29c86af8f50",
+  "fields": {
+    "created_at": "2026-09-13T13:13:41.316Z",
+    "updated_at": "2026-09-13T13:13:41.316Z",
+    "title": "[Kênh đối thủ tongkhobatluoiminhkh] Clip tiktok_nowm_1789305212_8937",
+    "file": "inputs/tiktok_nowm_1789305212_8937.mp4",
+    "duration": 33.083083,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7340234841318853906",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "36d7818f-1cd5-4718-bd1c-bbcaecaebc48",
+  "fields": {
+    "created_at": "2026-09-13T13:51:24.930Z",
+    "updated_at": "2026-09-13T13:51:24.930Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7525051600876932370_1789307479_492",
+    "file": "inputs/tiktok_7525051600876932370_1789307479_492.mp4",
+    "duration": 21.166667,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7525051600876932370",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "3ddcd525-4b38-4821-a7ea-1c136bf8af0a",
+  "fields": {
+    "created_at": "2026-09-14T06:45:04.786Z",
+    "updated_at": "2026-09-14T06:45:04.786Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7591454775128952085_1789368297_256",
+    "file": "inputs/tiktok_7591454775128952085_1789368297_256.mp4",
+    "duration": 38.666667,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7591454775128952085",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "3f70f5e5-5a67-44a5-8a45-b00618ef3e54",
+  "fields": {
+    "created_at": "2026-09-14T06:44:59.735Z",
+    "updated_at": "2026-09-14T06:44:59.735Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7591819041900203284_1789368293_487",
+    "file": "inputs/tiktok_7591819041900203284_1789368293_487.mp4",
+    "duration": 14.966667,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7591819041900203284",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "3f8cdd66-6bb7-4c59-b37f-4d8f9ece4e03",
+  "fields": {
+    "created_at": "2026-09-13T13:50:33.012Z",
+    "updated_at": "2026-09-13T13:50:33.012Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7613795903551327506_1789307417_305",
+    "file": "inputs/tiktok_7613795903551327506_1789307417_305.mp4",
+    "duration": 59.1,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7613795903551327506",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "3fcde933-b9f6-4dcd-bfce-20629b31ad8f",
+  "fields": {
+    "created_at": "2026-09-13T13:50:56.899Z",
+    "updated_at": "2026-09-13T13:50:56.900Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7609957397993393429_1789307440_524",
+    "file": "inputs/tiktok_7609957397993393429_1789307440_524.mp4",
+    "duration": 47.833333,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7609957397993393429",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "41c767d4-a17b-4d97-abab-36a9544e84cc",
+  "fields": {
+    "created_at": "2026-09-13T08:20:22.300Z",
+    "updated_at": "2026-09-13T08:20:22.300Z",
+    "title": "[Kênh đối thủ tongkhobatluoiminhkh] Clip tiktok_nowm_1789287617_3230",
+    "file": "inputs/tiktok_nowm_1789287617_3230.mp4",
+    "duration": 30.563897,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7394321760327306504",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "442b1739-d45d-41df-9da4-d4bdb451bd72",
+  "fields": {
+    "created_at": "2026-09-14T02:42:32.952Z",
+    "updated_at": "2026-09-14T02:42:32.952Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7608403899627752725_1789353742_767",
+    "file": "inputs/tiktok_7608403899627752725_1789353742_767.mp4",
+    "duration": 51.0,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7608403899627752725",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "47956db2-3fe9-4fdb-9096-06dce039a468",
+  "fields": {
+    "created_at": "2026-09-14T06:44:57.523Z",
+    "updated_at": "2026-09-14T06:44:57.523Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7591819041900203284_1789368294_187",
+    "file": "inputs/tiktok_7591819041900203284_1789368294_187.mp4",
+    "duration": 15.033333,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7591819041900203284",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "4b2e93ac-de22-4e28-8703-44c0c8b7d415",
+  "fields": {
+    "created_at": "2026-09-14T06:45:09.306Z",
+    "updated_at": "2026-09-14T06:45:09.306Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7590355285261159701_1789368304_127",
+    "file": "inputs/tiktok_7590355285261159701_1789368304_127.mp3",
+    "duration": 54.256327,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7590355285261159701",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "4baf9a16-e23f-4bd6-bd4e-bb2cf8ddfe85",
+  "fields": {
+    "created_at": "2026-09-14T02:42:13.130Z",
+    "updated_at": "2026-09-14T02:42:13.130Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7610771105627835669_1789353717_401",
+    "file": "inputs/tiktok_7610771105627835669_1789353717_401.mp4",
+    "duration": 57.9,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7610771105627835669",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "58013551-4b30-4b05-bc96-943bb819ae46",
+  "fields": {
+    "created_at": "2026-09-14T02:42:44.637Z",
+    "updated_at": "2026-09-14T02:42:44.637Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7607280425370799381_1789353752_920",
+    "file": "inputs/tiktok_7607280425370799381_1789353752_920.mp4",
+    "duration": 105.8,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7607280425370799381",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "58203c73-3c7e-4ef5-8be9-6b3f904b53b8",
+  "fields": {
+    "created_at": "2026-09-13T13:41:49.208Z",
+    "updated_at": "2026-09-13T13:41:49.208Z",
+    "title": "[Kênh đối thủ tongkhobatluoiminhkh] Clip tiktok_7452525172139035911_1789306903_962",
+    "file": "inputs/tiktok_7452525172139035911_1789306903_962.mp4",
+    "duration": 17.266016,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7452525172139035911",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "5af1d649-fa88-4892-bb16-bc7f6f2343e3",
+  "fields": {
+    "created_at": "2026-09-14T06:44:54.234Z",
+    "updated_at": "2026-09-14T06:44:54.234Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7592121951074716948_1789368290_324",
+    "file": "inputs/tiktok_7592121951074716948_1789368290_324.mp4",
+    "duration": 27.766667,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7592121951074716948",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "5c10339a-d0e0-4201-a9d5-d685e6d13fe5",
+  "fields": {
+    "created_at": "2026-09-14T02:40:54.423Z",
+    "updated_at": "2026-09-14T02:40:54.423Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7662338282029714708_1789353647_760",
+    "file": "inputs/tiktok_7662338282029714708_1789353647_760.mp4",
+    "duration": 19.266667,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7662338282029714708",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "6235a8e5-c659-49d9-bf6a-6f2ce2ff3d80",
+  "fields": {
+    "created_at": "2026-09-14T02:33:48.303Z",
+    "updated_at": "2026-09-14T02:33:48.303Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_76623760",
+    "file": "inputs/tiktok_7662376015594900743_1789353160_963.mp4",
+    "duration": 14.125,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": null,
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "653fad17-20ea-40ce-a8e6-0278301fba18",
+  "fields": {
+    "created_at": "2026-09-13T13:41:05.448Z",
+    "updated_at": "2026-09-13T13:41:05.448Z",
+    "title": "[Kênh đối thủ tongkhobatluoiminhkh] Clip tiktok_7272586842602573063_1789306857_552",
+    "file": "inputs/tiktok_7272586842602573063_1789306857_552.mp4",
+    "duration": 89.556223,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7272586842602573063",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "654264d2-8cdc-4f1b-a199-ed1fbd6899d9",
+  "fields": {
+    "created_at": "2026-09-14T06:45:13.157Z",
+    "updated_at": "2026-09-14T06:45:13.157Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7590355285261159701_1789368304_148",
+    "file": "inputs/tiktok_7590355285261159701_1789368304_148.mp4",
+    "duration": 32.566667,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7590355285261159701",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "67554991-afff-4d46-8406-8d26c49b1840",
+  "fields": {
+    "created_at": "2026-09-14T02:41:25.783Z",
+    "updated_at": "2026-09-14T02:41:25.783Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7632156667202915605_1789353673_648",
+    "file": "inputs/tiktok_7632156667202915605_1789353673_648.mp4",
+    "duration": 42.7,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7632156667202915605",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "6f28bbfe-8213-4698-b386-3bbdb1cef98f",
+  "fields": {
+    "created_at": "2026-09-13T13:13:48.080Z",
+    "updated_at": "2026-09-13T13:13:48.080Z",
+    "title": "[Kênh đối thủ tongkhobatluoiminhkh] Clip tiktok_nowm_1789305221_9734",
+    "file": "inputs/tiktok_nowm_1789305221_9734.mp4",
+    "duration": 27.811144,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7249386652785806598",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "76edb512-1c6d-4f07-b9ea-7dc9996d565d",
+  "fields": {
+    "created_at": "2026-09-14T06:45:16.539Z",
+    "updated_at": "2026-09-14T06:45:16.539Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7590003434238004501_1789368309_250",
+    "file": "inputs/tiktok_7590003434238004501_1789368309_250.mp4",
+    "duration": 46.5,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7590003434238004501",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "77369a11-7219-42c9-9135-a1b97b1ffa14",
+  "fields": {
+    "created_at": "2026-09-14T02:30:14.011Z",
+    "updated_at": "2026-09-14T02:30:14.011Z",
+    "title": "[Đối thủ @tongkhobatluoiminhkhang] Clip tiktok_7271472099368144134_1789353009_225",
+    "file": "inputs/tiktok_7271472099368144134_1789353009_225.mp4",
+    "duration": 61.4,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7271472099368144134",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "7a216243-28f5-4c5f-9a2f-a57a85253074",
+  "fields": {
+    "created_at": "2026-09-14T06:44:53.699Z",
+    "updated_at": "2026-09-14T06:44:53.699Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7592121951074716948_1789368287_387",
+    "file": "inputs/tiktok_7592121951074716948_1789368287_387.mp4",
+    "duration": 27.766667,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7592121951074716948",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "80046006-5cdd-4a7c-818b-377a64ceeee6",
+  "fields": {
+    "created_at": "2026-09-13T13:51:43.216Z",
+    "updated_at": "2026-09-13T13:51:43.216Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7532335890509630727_1789307495_728",
+    "file": "inputs/tiktok_7532335890509630727_1789307495_728.mp4",
+    "duration": 30.133333,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7532335890509630727",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "8cdb2dc1-8585-47ee-b8ee-5f3a07b50f51",
+  "fields": {
+    "created_at": "2026-09-14T02:40:41.554Z",
+    "updated_at": "2026-09-14T02:40:41.554Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7670771014086757653_1789353625_471",
+    "file": "inputs/tiktok_7670771014086757653_1789353625_471.mp4",
+    "duration": 60.76,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7670771014086757653",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "8f172031-970c-4d0a-854a-b9a0f33e21f3",
+  "fields": {
+    "created_at": "2026-09-14T06:45:04.641Z",
+    "updated_at": "2026-09-14T06:45:04.641Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7591454775128952085_1789368299_999",
+    "file": "inputs/tiktok_7591454775128952085_1789368299_999.mp4",
+    "duration": 38.666667,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7591454775128952085",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "8f29e76d-d8c3-4426-9b48-071f564c314d",
+  "fields": {
+    "created_at": "2026-09-14T02:41:30.189Z",
+    "updated_at": "2026-09-14T02:41:30.189Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7619166776399564052_1789353685_623",
+    "file": "inputs/tiktok_7619166776399564052_1789353685_623.mp4",
+    "duration": 41.2,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7619166776399564052",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "90d204a0-03ff-48df-8adf-58015dd04abb",
+  "fields": {
+    "created_at": "2026-09-13T13:41:18.653Z",
+    "updated_at": "2026-09-13T13:41:18.654Z",
+    "title": "[Kênh đối thủ tongkhobatluoiminhkh] Clip tiktok_7406566977810091271_1789306873_281",
+    "file": "inputs/tiktok_7406566977810091271_1789306873_281.mp4",
+    "duration": 31.164498,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7406566977810091271",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "9291546e-5b79-43d1-9b54-65963ba57912",
+  "fields": {
+    "created_at": "2026-09-14T06:45:31.580Z",
+    "updated_at": "2026-09-14T06:45:31.580Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7588500563474517269_1789368317_746",
+    "file": "inputs/tiktok_7588500563474517269_1789368317_746.mp4",
+    "duration": 54.083333,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7588500563474517269",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "95020ace-363f-4cac-bf03-bfdd03196e71",
+  "fields": {
+    "created_at": "2026-09-13T13:40:57.721Z",
+    "updated_at": "2026-09-13T13:40:57.722Z",
+    "title": "[Kênh đối thủ tongkhobatluoiminhkh] Clip tiktok_7454068182261763336_1789306853_580",
+    "file": "inputs/tiktok_7454068182261763336_1789306853_580.mp4",
+    "duration": 34.3,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7454068182261763336",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "9cd102dc-371e-468b-85ea-8c65f962b365",
+  "fields": {
+    "created_at": "2026-09-14T02:26:56.335Z",
+    "updated_at": "2026-09-14T02:26:56.335Z",
+    "title": "[Đối thủ @tongkhobatluoiminhkhang] Clip tiktok_7355371521654738194_1789352802_390",
+    "file": "inputs/tiktok_7355371521654738194_1789352802_390.mp4",
+    "duration": 35.5,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7355371521654738194",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "9dd64f06-bb4a-41da-8427-1c793c490e18",
+  "fields": {
+    "created_at": "2026-09-13T13:41:43.194Z",
+    "updated_at": "2026-09-13T13:41:43.194Z",
+    "title": "[Kênh đối thủ tongkhobatluoiminhkh] Clip tiktok_7622215809544326416_1789306893_313",
+    "file": "inputs/tiktok_7622215809544326416_1789306893_313.mp4",
+    "duration": 35.88,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7622215809544326416",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "aaf55a27-ba0e-4a9b-87ee-aed103ea8bec",
+  "fields": {
+    "created_at": "2026-09-14T02:43:43.248Z",
+    "updated_at": "2026-09-14T02:43:43.248Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7593164530989960469_1789353818_315",
+    "file": "inputs/tiktok_7593164530989960469_1789353818_315.mp4",
+    "duration": 32.125,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7593164530989960469",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "b912439f-e251-4d09-89f4-877a9022d130",
+  "fields": {
+    "created_at": "2026-09-14T02:42:57.521Z",
+    "updated_at": "2026-09-14T02:42:57.521Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7600237625932254484_1789353768_749",
+    "file": "inputs/tiktok_7600237625932254484_1789353768_749.mp4",
+    "duration": 50.216884,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7600237625932254484",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "ba854725-795c-4ed9-81e5-e56ccadd562e",
+  "fields": {
+    "created_at": "2026-09-14T02:41:39.574Z",
+    "updated_at": "2026-09-14T02:41:39.574Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7618027247391247637_1789353690_440",
+    "file": "inputs/tiktok_7618027247391247637_1789353690_440.mp4",
+    "duration": 77.125,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7618027247391247637",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "bc6eca70-0ad4-4598-a719-d45f0d640a2a",
+  "fields": {
+    "created_at": "2026-09-14T02:43:17.237Z",
+    "updated_at": "2026-09-14T02:43:17.237Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7596900132201843989_1789353793_983",
+    "file": "inputs/tiktok_7596900132201843989_1789353793_983.mp4",
+    "duration": 46.12,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7596900132201843989",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "c11b773f-40a3-4694-bf8c-a5fff012c861",
+  "fields": {
+    "created_at": "2026-09-14T02:40:47.557Z",
+    "updated_at": "2026-09-14T02:40:47.557Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7670470150767807764_1789353641_851",
+    "file": "inputs/tiktok_7670470150767807764_1789353641_851.mp4",
+    "duration": 40.266667,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7670470150767807764",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "c8bf4c4e-55e1-48f4-878e-27f43c711f0b",
+  "fields": {
+    "created_at": "2026-09-14T06:45:22.601Z",
+    "updated_at": "2026-09-14T06:45:22.601Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7588500563474517269_1789368316_314",
+    "file": "inputs/tiktok_7588500563474517269_1789368316_314.mp4",
+    "duration": 54.083333,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7588500563474517269",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "ca21fde2-327e-47f1-aa12-ae61e97a5d8e",
+  "fields": {
+    "created_at": "2026-09-14T02:40:16.556Z",
+    "updated_at": "2026-09-14T02:40:16.556Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7570690977216630037_1789353606_140",
+    "file": "inputs/tiktok_7570690977216630037_1789353606_140.mp4",
+    "duration": 24.833333,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7570690977216630037",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "cf86442e-ff96-4669-99e4-5f53d9e5985e",
+  "fields": {
+    "created_at": "2026-09-14T02:27:04.469Z",
+    "updated_at": "2026-09-14T02:27:04.469Z",
+    "title": "[Đối thủ @tongkhobatluoiminhkhang] Clip tiktok_7363992550652316936_1789352816_904",
+    "file": "inputs/tiktok_7363992550652316936_1789352816_904.mp4",
+    "duration": 24.574575,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7363992550652316936",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "d003b2b2-7ddc-44f0-b786-0ce4543a92b5",
+  "fields": {
+    "created_at": "2026-09-13T13:41:13.265Z",
+    "updated_at": "2026-09-13T13:41:13.265Z",
+    "title": "[Kênh đối thủ tongkhobatluoiminhkh] Clip tiktok_7449617437726706952_1789306865_629",
+    "file": "inputs/tiktok_7449617437726706952_1789306865_629.mp4",
+    "duration": 24.666667,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7449617437726706952",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "d0fe79ff-4874-4b1a-8910-ca411a670954",
+  "fields": {
+    "created_at": "2026-09-14T02:43:38.719Z",
+    "updated_at": "2026-09-14T02:43:38.719Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7593926739496029460_1789353810_644",
+    "file": "inputs/tiktok_7593926739496029460_1789353810_644.mp4",
+    "duration": 54.1,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7593926739496029460",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "d214e21a-a5a7-4ecf-becb-836fcb8c75a5",
+  "fields": {
+    "created_at": "2026-09-14T06:45:17.787Z",
+    "updated_at": "2026-09-14T06:45:17.787Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7590003434238004501_1789368313_400",
+    "file": "inputs/tiktok_7590003434238004501_1789368313_400.mp4",
+    "duration": 46.5,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7590003434238004501",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "d58a907d-9a8d-43f0-8ef4-d451cda8d70d",
+  "fields": {
+    "created_at": "2026-09-14T02:40:06.559Z",
+    "updated_at": "2026-09-14T02:40:06.559Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7569922499639643413_1789353596_573",
+    "file": "inputs/tiktok_7569922499639643413_1789353596_573.mp4",
+    "duration": 35.566667,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7569922499639643413",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "daed7dc8-e43f-4fba-b70a-149f9a94c060",
+  "fields": {
+    "created_at": "2026-09-14T02:41:53.178Z",
+    "updated_at": "2026-09-14T02:41:53.178Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7616578081221922069_1789353699_510",
+    "file": "inputs/tiktok_7616578081221922069_1789353699_510.mp4",
+    "duration": 66.466667,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7616578081221922069",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "dc3c3ed5-2b16-4543-891a-110fe0c12275",
+  "fields": {
+    "created_at": "2026-09-13T13:51:51.043Z",
+    "updated_at": "2026-09-13T13:51:51.043Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7598138264142335253_1789307503_941",
+    "file": "inputs/tiktok_7598138264142335253_1789307503_941.mp4",
+    "duration": 49.766667,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7598138264142335253",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "dcf4aa38-bac7-4cde-ac2f-c2456187d847",
+  "fields": {
+    "created_at": "2026-09-13T13:52:08.646Z",
+    "updated_at": "2026-09-13T13:52:08.646Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7509132376941858056_1789307519_775",
+    "file": "inputs/tiktok_7509132376941858056_1789307519_775.mp4",
+    "duration": 40.166667,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7509132376941858056",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "dddf5383-8475-4d48-8df0-14f3a40c9a4c",
+  "fields": {
+    "created_at": "2026-09-13T13:13:32.952Z",
+    "updated_at": "2026-09-13T13:13:32.952Z",
+    "title": "[Kênh đối thủ tongkhobatluoiminhkh] Clip tiktok_nowm_1789305200_6902",
+    "file": "inputs/tiktok_nowm_1789305200_6902.mp4",
+    "duration": 38.166016,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7312403567187332370",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "de6e8e91-46df-43e3-b1e7-2ac50698b399",
+  "fields": {
+    "created_at": "2026-09-14T02:43:52.016Z",
+    "updated_at": "2026-09-14T02:43:52.016Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7592220511220894996_1789353823_350",
+    "file": "inputs/tiktok_7592220511220894996_1789353823_350.mp4",
+    "duration": 52.066667,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7592220511220894996",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "deb8402f-caf8-4ece-9d35-b8397261f1e8",
+  "fields": {
+    "created_at": "2026-09-14T02:42:22.501Z",
+    "updated_at": "2026-09-14T02:42:22.501Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7609684317454830868_1789353733_109",
+    "file": "inputs/tiktok_7609684317454830868_1789353733_109.mp4",
+    "duration": 19.933333,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7609684317454830868",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "e2c85382-cf77-4a49-a6bc-242ad74df177",
+  "fields": {
+    "created_at": "2026-09-14T02:40:25.580Z",
+    "updated_at": "2026-09-14T02:40:25.580Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7574600125633498389_1789353616_781",
+    "file": "inputs/tiktok_7574600125633498389_1789353616_781.mp4",
+    "duration": 35.566667,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7574600125633498389",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "e712c1a8-91bd-458c-b86e-eb8d572b6076",
+  "fields": {
+    "created_at": "2026-09-14T02:30:32.464Z",
+    "updated_at": "2026-09-14T02:30:32.464Z",
+    "title": "[Đối thủ @tongkhobatluoiminhkhang] Clip tiktok_7442561809124445458_1789353017_304",
+    "file": "inputs/tiktok_7442561809124445458_1789353017_304.mp4",
+    "duration": 43.266667,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7442561809124445458",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "e8cea507-dda8-49af-923d-8cd51ad7cda4",
+  "fields": {
+    "created_at": "2026-09-13T13:50:17.860Z",
+    "updated_at": "2026-09-13T13:50:17.860Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7624002472373243143_1789307411_293",
+    "file": "inputs/tiktok_7624002472373243143_1789307411_293.mp4",
+    "duration": 66.966667,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7624002472373243143",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "e9cec0a3-55dc-41bd-850c-2b324cddcf06",
+  "fields": {
+    "created_at": "2026-09-14T02:30:38.494Z",
+    "updated_at": "2026-09-14T02:30:38.494Z",
+    "title": "[Đối thủ @tongkhobatluoiminhkhang] Clip tiktok_7390384960395300104_1789353032_289",
+    "file": "inputs/tiktok_7390384960395300104_1789353032_289.mp4",
+    "duration": 16.066066,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7390384960395300104",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "eafdcdcf-da95-4b5c-9db7-84317c4ca963",
+  "fields": {
+    "created_at": "2026-09-14T02:43:21.332Z",
+    "updated_at": "2026-09-14T02:43:21.332Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7596219484982054164_1789353797_927",
+    "file": "inputs/tiktok_7596219484982054164_1789353797_927.mp4",
+    "duration": 30.033008,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7596219484982054164",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "eb66f01c-2b1b-4d5b-a04b-4dafd56ca3af",
+  "fields": {
+    "created_at": "2026-09-14T02:43:13.103Z",
+    "updated_at": "2026-09-14T02:43:13.103Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7597028677943168277_1789353788_319",
+    "file": "inputs/tiktok_7597028677943168277_1789353788_319.mp4",
+    "duration": 51.066667,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7597028677943168277",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "ece5a8bd-73dd-4cd1-ab7f-cf0aecf2a90e",
+  "fields": {
+    "created_at": "2026-09-14T02:41:57.512Z",
+    "updated_at": "2026-09-14T02:41:57.512Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7614353899671145748_1789353713_524",
+    "file": "inputs/tiktok_7614353899671145748_1789353713_524.mp4",
+    "duration": 10.1,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7614353899671145748",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "f8f87b8e-8a31-4dc9-93f2-4cce13a06a05",
+  "fields": {
+    "created_at": "2026-09-13T13:51:35.883Z",
+    "updated_at": "2026-09-13T13:51:35.883Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7612605104281193736_1789307484_381",
+    "file": "inputs/tiktok_7612605104281193736_1789307484_381.mp4",
+    "duration": 70.266667,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7612605104281193736",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "f908dbbe-a3d6-41d6-99b5-8506f9e90448",
+  "fields": {
+    "created_at": "2026-09-14T02:33:48.413Z",
+    "updated_at": "2026-09-14T02:33:48.413Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_76789795",
+    "file": "inputs/tiktok_7678979539141168402_1789353181_795.mp4",
+    "duration": 76.96,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": null,
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "feaf62dc-8524-4fc4-8ec1-c53ed178d84f",
+  "fields": {
+    "created_at": "2026-09-13T13:51:19.481Z",
+    "updated_at": "2026-09-13T13:51:19.481Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7645173557563051271_1789307456_554",
+    "file": "inputs/tiktok_7645173557563051271_1789307456_554.mp4",
+    "duration": 227.4,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7645173557563051271",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoraw",
+  "pk": "fec1e34b-9692-4c3e-82a8-4726104ab156",
+  "fields": {
+    "created_at": "2026-09-14T02:43:30.231Z",
+    "updated_at": "2026-09-14T02:43:30.231Z",
+    "title": "[Kênh đối thủ bebatthinhtheu] Clip tiktok_7594799819508436244_1789353801_264",
+    "file": "inputs/tiktok_7594799819508436244_1789353801_264.mp4",
+    "duration": 58.125,
+    "width": 1080,
+    "height": 1920,
+    "category": "BE_TRON",
+    "source_url": "https://www.tiktok.com/@tiktok/video/7594799819508436244",
+    "is_active": true
+  }
+},
+{
+  "model": "videos.videoscript",
+  "pk": "0a22fc00-b6bb-4e43-8903-33c7d99b5a80",
+  "fields": {
+    "created_at": "2026-09-13T13:05:01.769Z",
+    "updated_at": "2026-09-13T13:05:01.769Z",
+    "topic": "Bể bạt PVC 5 zem nuôi lươn không bùn siêu bền - Bể Bạt Trọng Trung",
+    "target_duration": 40,
+    "target_words": 111,
+    "content": "Muốn nuôi lươn không bùn đỡ tốn tiền thì chọn ngay Bể Bạt Trọng Trung. Bạt PVC xanh bộ đội ba lớp dày đúng năm zem, dẻo dai, chống thấm tuyệt đối, độ bền ngoài trời ba đến năm năm. Tiết kiệm hơn bảy mươi phần trăm chi phí so với hồ xi măng, lắp trong ba mươi phút, dễ di dời. Bể có van xả đáy, nuôi lươn, ốc, cá hay trữ nước. Xưởng may ép nhiệt mọi kích thước. Bà con nhấp ngay tay vào giỏ hàng màu vàng ở góc dưới video để chọn kích thước và đặt mua trực tiếp từ xưởng Bể Bạt Trọng Trung nhé!",
+    "model_used": "gemini-3.6-flash",
+    "is_approved": true
+  }
+},
+{
+  "model": "videos.videoscript",
+  "pk": "306e7e1d-572f-48b7-8edd-637cb956b5c7",
+  "fields": {
+    "created_at": "2026-09-13T08:22:07.774Z",
+    "updated_at": "2026-09-13T08:22:07.774Z",
+    "topic": "Bể bạt Trọng Trung 5 zem nuôi thủy sản",
+    "target_duration": 40,
+    "target_words": 110,
+    "content": "Muốn nuôi lươn nuôi ốc thì chọn ngay Bể Bạt Trọng Trung nha! Xưởng em làm bạt PVC 3 lớp xanh bộ đội dày đúng 5 zem siêu dẻo dai, chống rách, bền 8 đến 10 năm ngoài trời. Tiết kiệm hơn 70% chi phí so với hồ xi măng, lắp 30 phút, dễ di dời. Phù hợp nuôi lươn không bùn, ốc nhồi, cá tôm. Xưởng may ép nhiệt mọi kích thước, có van rốn xả đáy sạch sẽ. Bà con nhấp ngay tay vào giỏ hàng màu vàng ở góc dưới video để chọn kích thước và đặt mua trực tiếp từ xưởng Bể Bạt Trọng Trung nhé!",
+    "model_used": "gemini-3.6-flash",
+    "is_approved": true
+  }
+},
+{
+  "model": "videos.videoscript",
+  "pk": "418f1ee0-8098-49d5-ad2b-4f4a56291098",
+  "fields": {
+    "created_at": "2026-09-13T07:36:14.718Z",
+    "updated_at": "2026-09-13T07:36:14.718Z",
+    "topic": "Bể bạt Trọng Trung 5 zem nuôi thủy sản",
+    "target_duration": 40,
+    "target_words": 112,
+    "content": "Bà con ngại xây hồ xi măng tốn kém thì chọn Bể Bạt Trọng Trung. Tiết kiệm hơn bảy mươi phần trăm, lắp ba mươi phút, tháo dỡ di dời cực dễ. Bạt PVC ba lớp xanh bộ đội, độ dày đúng năm zem siêu dẻo dai, chịu nắng mưa tám đến mười năm ngoài trời không mục nát. Hợp nuôi lươn không bùn, ốc nhồi, cá chạch, ếch, trữ nước. Xưởng ép nhiệt mọi kích thước, có van xả đáy xả bùn rất nhàn. Bà con để lại bình luận hoặc số điện thoại, xưởng Bể Bạt Trọng Trung sẽ liên hệ tư vấn và gửi hàng tận nhà toàn quốc!",
+    "model_used": "gemini-3.6-flash",
+    "is_approved": true
+  }
+},
+{
+  "model": "videos.videoscript",
+  "pk": "472e0464-4417-4df3-8936-dd881db4fcbb",
+  "fields": {
+    "created_at": "2026-09-13T13:16:19.934Z",
+    "updated_at": "2026-09-13T13:16:19.934Z",
+    "topic": "Bể Bạt Nuôi Cá, Ốc, Ếch, Lươn PVC Cao Cấp - Đủ Kích Cỡ, Tặng Kèm Van Xả Đáy Tiện Lợi",
+    "target_duration": 40,
+    "target_words": 111,
+    "content": "Chăn nuôi cực khỏe nhờ bể bạt cao cấp của xưởng Bể Bạt Trọng Trung bà con ơi! Tiết kiệm hơn 70% chi phí xây hồ xi măng, lắp nhanh 30 phút, dễ di dời. Bạt PVC xanh bộ đội 3 lớp, độ dày đúng 5 zem, chống thấm tuyệt đối, bền ngoài trời 3 đến 5 năm. Phù hợp nuôi lươn không bùn, ốc nhồi, ếch, trữ nước. Xưởng may ép nhiệt mọi kích thước, tặng van rốn xả đáy. Bà con nhấp ngay tay vào giỏ hàng màu vàng ở góc dưới video để chọn kích thước và đặt mua trực tiếp từ xưởng Bể Bạt Trọng Trung nhé!",
+    "model_used": "gemini-3.6-flash",
+    "is_approved": true
+  }
+},
+{
+  "model": "videos.videoscript",
+  "pk": "4b24584a-6244-4939-8abd-659152112ba6",
+  "fields": {
+    "created_at": "2026-09-13T08:17:17.174Z",
+    "updated_at": "2026-09-13T08:17:17.174Z",
+    "topic": "Bể bạt PVC 5 zem nuôi lươn không bùn siêu bền Trọng Trung",
+    "target_duration": 30,
+    "target_words": 86,
+    "content": "Muốn nuôi lươn không bùn hiệu quả ghé Bể Bạt Trọng Trung bà con ơi! Bạt PVC 3 lớp xanh bộ đội chuẩn 5 zem siêu dẻo dai, chống rách, phơi nắng mưa 8 đến 10 năm không mục. Rẻ hơn 70% xây hồ xi măng, lắp 30 phút, có van rốn xả đáy sạch sẽ. Bà con nhấp ngay tay vào giỏ hàng màu vàng ở góc dưới video để chọn kích thước và đặt mua trực tiếp từ xưởng Bể Bạt Trọng Trung nhé!",
+    "model_used": "gemini-3.6-flash",
+    "is_approved": true
+  }
+},
+{
+  "model": "videos.videoscript",
+  "pk": "4fcaaa7d-57d8-4796-8853-d2472fa04281",
+  "fields": {
+    "created_at": "2026-09-13T07:33:34.087Z",
+    "updated_at": "2026-09-13T07:33:34.087Z",
+    "topic": "Bể bạt Trọng Trung 5 zem nuôi thủy sản",
+    "target_duration": 30,
+    "target_words": 85,
+    "content": "Muốn nuôi lươn ốc cứ chọn Bể Bạt Trọng Trung! Bạt PVC 3 lớp xanh bộ đội dày đúng 5 zem dẻo dai, chịu nắng mưa 8 đến 10 năm không mục, tiết kiệm 70% chi phí. Lắp 30 phút, dễ di dời, van rốn xả đáy xả bùn cực nhàn. Xưởng may ép nhiệt mọi kích thước. Bà con để lại bình luận hoặc số điện thoại, xưởng Bể Bạt Trọng Trung sẽ liên hệ tư vấn và gửi hàng tận nhà toàn quốc!",
+    "model_used": "gemini-3.6-flash",
+    "is_approved": true
+  }
+},
+{
+  "model": "videos.videoscript",
+  "pk": "5db3e921-4da2-4718-8ac2-91b4d40bc52a",
+  "fields": {
+    "created_at": "2026-09-13T07:26:04.633Z",
+    "updated_at": "2026-09-13T07:26:04.633Z",
+    "topic": "Bể bạt 2x1x0.7m nuôi lươn không bùn siêu bền 8 năm - Bể Bạt Trọng Trung",
+    "target_duration": 40,
+    "target_words": 106,
+    "content": "Nuôi lươn không bùn siêu lời cùng Bể Bạt Trọng Trung bà con ơi! Mẫu bể kích thước 5x3x1m dùng 35m2 bạt, dung tích 15m3 thay thế hoàn toàn hồ xi măng. Chất liệu bạt PVC 3 lớp xanh bộ đội siêu bền 8 đến 10 năm, chịu nắng mưa cực tốt. Bể giúp tiết kiệm 70% chi phí, lắp đặt nhanh trong 30 phút. Đặc biệt có rốn xả đáy xả bùn siêu sạch không lo dịch bệnh. Bà con để lại bình luận hoặc số điện thoại, xưởng Bể Bạt Trọng Trung sẽ liên hệ tư vấn kích thước và gửi hàng tận nhà!",
+    "model_used": "gemini-3.6-flash",
+    "is_approved": true
+  }
+},
+{
+  "model": "videos.videoscript",
+  "pk": "738a852b-359d-4a09-a4ba-fbe4a9e58ed8",
+  "fields": {
+    "created_at": "2026-09-13T13:03:33.087Z",
+    "updated_at": "2026-09-13T13:03:33.087Z",
+    "topic": "Bể bạt PVC 5 zem nuôi lươn không bùn siêu bền - Bể Bạt Trọng Trung",
+    "target_duration": 40,
+    "target_words": 111,
+    "content": "Bà con nuôi lươn không bùn ngại xây hồ xi măng đắt đỏ thì chọn Bể Bạt Trọng Trung nha. Bạt PVC ba lớp xanh bộ đội chuẩn năm zem dẻo dai, chống thấm tuyệt đối, bền ngoài trời ba đến năm năm. Tiết kiệm hơn bảy mươi phần trăm chi phí, lắp nhanh ba mươi phút, dễ di dời. Hợp nuôi lươn, ốc nhồi, cá chạch, ếch, trữ nước. Xưởng ép nhiệt mọi kích thước, kèm van rốn xả đáy. Bà con nhấp ngay tay vào giỏ hàng màu vàng ở góc dưới video để chọn kích thước và đặt mua trực tiếp từ xưởng Bể Bạt Trọng Trung nhé!",
+    "model_used": "gemini-3.6-flash",
+    "is_approved": true
+  }
+},
+{
+  "model": "videos.videoscript",
+  "pk": "74e7707d-6874-4a8f-a1ff-b03d16ba6d8b",
+  "fields": {
+    "created_at": "2026-09-14T06:45:18.473Z",
+    "updated_at": "2026-09-14T06:45:18.473Z",
+    "topic": "Bể bạt may sẵn đóng khoen - Tiện lợi, dễ dùng",
+    "target_duration": 40,
+    "target_words": 111,
+    "content": "Bà con nuôi lươn, ốc nhồi nên chọn ngay bể bạt đóng khoen của Bể Bạt Trọng Trung. Bạt PVC 2 lớp xanh bộ đội dẻo dai, dày đúng 5 zem, chống thấm nước tuyệt đối, độ bền thực tế 3 đến 5 năm ngoài trời nắng mưa. Bể bạt tiết kiệm hơn 70% chi phí so với hồ xi măng, lắp 30 phút, dễ di dời. Xưởng may ép nhiệt theo kích thước, có van rốn xả đáy sạch sẽ. Bà con nhấp ngay tay vào giỏ hàng màu vàng ở góc dưới video để chọn kích thước và đặt mua trực tiếp từ xưởng Bể Bạt Trọng Trung nhé!",
+    "model_used": "gemini-3.6-flash",
+    "is_approved": true
+  }
+},
+{
+  "model": "videos.videoscript",
+  "pk": "78d11354-7e17-4f9f-a9a7-62aa0565cf35",
+  "fields": {
+    "created_at": "2026-09-13T08:50:48.003Z",
+    "updated_at": "2026-09-13T08:50:48.003Z",
+    "topic": "Đừng dại xây hồ xi măng nếu chưa biết 3 sự thật này về bể bạt PVC 5 zem xanh bộ đội!",
+    "target_duration": 40,
+    "target_words": 106,
+    "content": "Bà con đừng tốn chục triệu xây hồ xi măng vừa nứt nẻ lại khó dọn! Hãy dùng ngay bể bạt PVC ba lớp xanh bộ đội của Bể Bạt Trọng Trung. Bạt dày đúng năm zem siêu dẻo dai, bền tám đến mười năm ngoài trời nắng mưa. Rẻ hơn hồ xi măng bảy mươi phần trăm, lắp ráp ba mươi phút là xong. Rốn xả đáy gom sạch phân, thay nước chỉ một phút. Bà con nhấp ngay tay vào giỏ hàng màu vàng ở góc dưới video để chọn kích thước và đặt mua trực tiếp từ xưởng Bể Bạt Trọng Trung nhé!",
+    "model_used": "gemini-content-engine",
+    "is_approved": true
+  }
+},
+{
+  "model": "videos.videoscript",
+  "pk": "84fb18c5-b7e9-457e-af71-623207da33d8",
+  "fields": {
+    "created_at": "2026-09-13T13:17:53.127Z",
+    "updated_at": "2026-09-13T13:17:53.127Z",
+    "topic": "Bể Bạt Nuôi Cá, Ốc, Ếch, Lươn PVC Cao Cấp - Đủ Kích Cỡ, Tặng Kèm Van Xả Đáy Tiện Lợi",
+    "target_duration": 40,
+    "target_words": 111,
+    "content": "Nuôi lươn nuôi ốc mà xây bể xi măng tốn tiền khó di dời, bà con cứ dùng Bể Bạt Trọng Trung. Tiết kiệm hơn bảy mươi phần trăm chi phí, lắp đặt trong ba mươi phút. Bạt PVC ba lớp xanh bộ đội dày đúng năm zem, chống thấm tuyệt đối, độ bền thực tế ba đến năm năm. Thích hợp nuôi lươn không bùn, ốc nhồi, cá, ếch. Xưởng may ép nhiệt mọi kích thước, tặng van xả đáy. Bà con nhấp ngay tay vào giỏ hàng màu vàng ở góc dưới video để chọn kích thước và đặt mua trực tiếp từ xưởng Bể Bạt Trọng Trung nhé!",
+    "model_used": "gemini-3.6-flash",
+    "is_approved": true
+  }
+},
+{
+  "model": "videos.videoscript",
+  "pk": "861fb371-da9a-448c-85ce-bb595a1fa08b",
+  "fields": {
+    "created_at": "2026-09-13T07:32:39.646Z",
+    "updated_at": "2026-09-13T07:32:39.646Z",
+    "topic": "Bể bạt 2x1x0.7m nuôi lươn không bùn siêu bền 8 năm - Bể Bạt Trọng Trung",
+    "target_duration": 40,
+    "target_words": 112,
+    "content": "Bà con nuôi lươn không bùn xem bể bạt Trọng Trung nhé! Bể hai nhân một nhân không phẩy bảy mét bạt PVC ba lớp xanh bộ đội, dày đúng năm zem, siêu dẻo dai, chống rách, bền tám đến mười năm. Tiết kiệm hơn bảy mươi phần trăm chi phí so hồ xi măng, lắp đặt di dời ba mươi phút. Xưởng ép nhiệt mọi kích thước, có van rốn xả đáy. Hợp nuôi lươn, ốc nhồi, cá chạch, cá koi, ếch, trữ nước. Bà con để lại bình luận hoặc số điện thoại, xưởng Bể Bạt Trọng Trung sẽ liên hệ tư vấn và gửi hàng tận nhà toàn quốc!",
+    "model_used": "gemini-3.6-flash",
+    "is_approved": true
+  }
+},
+{
+  "model": "videos.videoscript",
+  "pk": "9a715f7f-fe94-4c3b-b973-11922879a005",
+  "fields": {
+    "created_at": "2026-09-13T13:57:36.448Z",
+    "updated_at": "2026-09-13T13:57:36.448Z",
+    "topic": "Bể bạt may sẵn đóng khoen - Tiện lợi, dễ dùng",
+    "target_duration": 40,
+    "target_words": 136,
+    "content": "Bà con đang tìm giải pháp nuôi lươn không bùn, nuôi ốc nhồi chi phí rẻ và bền đẹp? Đến ngay với Bể Bạt Trọng Trung! Xưởng chuyên may ép bể bạt PVC hai lớp xanh bộ đội chuẩn độ dày 5 zem (0.5mm) cực kỳ dẻo dai, chống thấm nước tuyệt đối, độ bền từ ba đến năm năm ngoài trời nắng mưa. Tiết kiệm bảy mươi phần trăm chi phí so với xây hồ xi măng, lắp đặt chỉ ba mươi phút là thả giống được ngay. Xưởng nhận may ép theo mọi kích thước yêu cầu, có sẵn rốn xả đáy tiện lợi. Bà con nhấp ngay tay vào giỏ hàng màu vàng ở góc dưới video để chọn kích thước và đặt mua trực tiếp từ xưởng Bể Bạt Trọng Trung nhé!",
+    "model_used": "gemini-3.6-flash",
+    "is_approved": true
+  }
+},
+{
+  "model": "videos.videoscript",
+  "pk": "a878f6b8-928e-4969-bede-fb456e5fde73",
+  "fields": {
+    "created_at": "2026-09-13T12:59:06.247Z",
+    "updated_at": "2026-09-13T12:59:06.247Z",
+    "topic": "Bể bạt PVC nuôi cá ốc đủ kích cỡ tặng van xả đáy",
+    "target_duration": 40,
+    "target_words": 107,
+    "content": "Nuôi cá ốc mà xây bể xi măng vừa tốn tiền vừa mất thời gian? Bà con chuyển sang dùng bể bạt PVC xanh bộ đội ba lớp của Bể Bạt Trọng Trung nhé. Bạt dày đúng năm zem, siêu dẻo dai, bền từ ba đến năm năm ngoài trời. Rẻ hơn hồ xi măng bảy mươi phần trăm, lắp ráp chỉ ba mươi phút. Được tặng rốn xả đáy, gom phân thay nước chỉ một phút. Bà con nhấp ngay tay vào giỏ hàng màu vàng ở góc dưới video để chọn kích thước và đặt mua trực tiếp từ xưởng Bể Bạt Trọng Trung nhé!",
+    "model_used": "gemini-content-engine",
+    "is_approved": true
+  }
+},
+{
+  "model": "videos.videoscript",
+  "pk": "b6826c31-ca56-45e0-a464-3a9c2164d587",
+  "fields": {
+    "created_at": "2026-09-13T13:09:28.397Z",
+    "updated_at": "2026-09-13T13:09:28.397Z",
+    "topic": "Bể bạt PVC 5 zem chuyên dụng bể bạt nuôi cá - Bể Bạt Trọng Trung",
+    "target_duration": 15,
+    "target_words": 47,
+    "content": "Bể Bạt Trọng Trung bạt PVC 3 lớp 5 zem, bền 3 đến 5 năm nắng mưa. Bà con nhấp ngay tay vào giỏ hàng màu vàng ở góc dưới video để chọn kích thước và đặt mua trực tiếp từ xưởng Bể Bạt Trọng Trung nhé!",
+    "model_used": "gemini-3.6-flash",
+    "is_approved": true
+  }
+},
+{
+  "model": "videos.videoscript",
+  "pk": "c771a7da-ee83-4175-83cf-a158d313da13",
+  "fields": {
+    "created_at": "2026-09-13T13:20:09.795Z",
+    "updated_at": "2026-09-13T13:20:09.795Z",
+    "topic": "Bể Bạt Nuôi Cá, Ốc, Ếch, Lươn PVC Cao Cấp - Đủ Kích Cỡ, Tặng Kèm Van Xả Đáy Tiện Lợi",
+    "target_duration": 40,
+    "target_words": 136,
+    "content": "Bà con đang tìm giải pháp nuôi lươn không bùn, nuôi ốc nhồi chi phí rẻ và bền đẹp? Đến ngay với Bể Bạt Trọng Trung! Xưởng chuyên may ép bể bạt PVC ba lớp xanh bộ đội chuẩn độ dày 5 zem (0.5mm) cực kỳ dẻo dai, chống thấm nước tuyệt đối, độ bền từ ba đến năm năm ngoài trời nắng mưa. Tiết kiệm bảy mươi phần trăm chi phí so với xây hồ xi măng, lắp đặt chỉ ba mươi phút là thả giống được ngay. Xưởng nhận may ép theo mọi kích thước yêu cầu, có sẵn rốn xả đáy tiện lợi. Bà con nhấp ngay tay vào giỏ hàng màu vàng ở góc dưới video để chọn kích thước và đặt mua trực tiếp từ xưởng Bể Bạt Trọng Trung nhé!",
+    "model_used": "gemini-3.6-flash",
+    "is_approved": true
+  }
+},
+{
+  "model": "videos.videoscript",
+  "pk": "e372ac00-dc00-42fd-9ca3-2720f8bb2cb0",
+  "fields": {
+    "created_at": "2026-09-14T02:37:45.798Z",
+    "updated_at": "2026-09-14T02:37:45.798Z",
+    "topic": "Mô hình chăn nuôi giá rẻ bằng bể bạt PVC",
+    "target_duration": 40,
+    "target_words": 112,
+    "content": "Muốn chăn nuôi vốn ít, bà con xem ngay Bể Bạt Trọng Trung nhé. Bể bạt PVC tiết kiệm hơn 70% chi phí xây hồ xi măng, lắp nhanh ba mươi phút, dễ di dời. Bạt PVC xanh bộ đội hai lớp dày đúng năm zem, dẻo dai, chống thấm tuyệt đối, độ bền từ ba đến năm năm. Rất hợp nuôi lươn, ốc, cá, ếch hoặc trữ nước. Xưởng may ép nhiệt theo yêu cầu, có sẵn van rốn xả đáy. Bà con nhấp ngay tay vào giỏ hàng màu vàng ở góc dưới video để chọn kích thước và đặt mua trực tiếp từ xưởng Bể Bạt Trọng Trung nhé!",
+    "model_used": "gemini-3.6-flash",
+    "is_approved": true
+  }
+},
+{
+  "model": "videos.videoscript",
+  "pk": "ed4f47d3-fcaf-4d98-a894-fb159d062c0d",
+  "fields": {
+    "created_at": "2026-09-14T06:45:06.669Z",
+    "updated_at": "2026-09-14T06:45:06.669Z",
+    "topic": "Mô hình chăn nuôi giá rẻ bằng bể bạt PVC",
+    "target_duration": 40,
+    "target_words": 136,
+    "content": "Bà con đang tìm giải pháp nuôi lươn không bùn, nuôi ốc nhồi chi phí rẻ và bền đẹp? Đến ngay với Bể Bạt Trọng Trung! Xưởng chuyên may ép bể bạt PVC hai lớp xanh bộ đội chuẩn độ dày 5 zem (0.5mm) cực kỳ dẻo dai, chống thấm nước tuyệt đối, độ bền từ ba đến năm năm ngoài trời nắng mưa. Tiết kiệm bảy mươi phần trăm chi phí so với xây hồ xi măng, lắp đặt chỉ ba mươi phút là thả giống được ngay. Xưởng nhận may ép theo mọi kích thước yêu cầu, có sẵn rốn xả đáy tiện lợi. Bà con nhấp ngay tay vào giỏ hàng màu vàng ở góc dưới video để chọn kích thước và đặt mua trực tiếp từ xưởng Bể Bạt Trọng Trung nhé!",
+    "model_used": "gemini-3.6-flash",
+    "is_approved": true
+  }
+},
+{
+  "model": "videos.videoscript",
+  "pk": "f6af51a8-9198-46bf-ad8a-c0e87fa03ba2",
+  "fields": {
+    "created_at": "2026-09-13T07:25:15.008Z",
+    "updated_at": "2026-09-13T07:25:15.008Z",
+    "topic": "Bể bạt PVC xanh bộ đội nuôi lươn không bùn: Tiết kiệm 70% chi phí so với xây hồ xi măng, lươn lớn nhanh không bệnh",
+    "target_duration": 30,
+    "target_words": 86,
+    "content": "Muốn nuôi lươn trúng lớn, bà con xài ngay Bể Bạt Trọng Trung. Bể hai nhân hai nhân một mét, mười sáu mét vuông bạt PVC xanh bộ đội ba lớp, chịu nắng mưa tám đến mười năm. Rẻ hơn xi măng bảy mươi phần trăm, lắp ba mươi phút. Rốn xả đáy sạch bùn, lươn lớn không bệnh. Bà con để lại bình luận hoặc số điện thoại, xưởng Bể Bạt Trọng Trung sẽ liên hệ tư vấn kích thước và gửi hàng tận nhà!",
+    "model_used": "gemini-3.6-flash",
+    "is_approved": true
+  }
+},
+{
+  "model": "videos.videoscript",
+  "pk": "f8485303-fff5-4b2b-81f8-11733353a0d0",
+  "fields": {
+    "created_at": "2026-09-13T07:28:21.640Z",
+    "updated_at": "2026-09-13T07:28:21.640Z",
+    "topic": "Bể bạt 1x1x0.5m nuôi thủy sản - Bể Bạt Trọng Trung",
+    "target_duration": 40,
+    "target_words": 112,
+    "content": "Nuôi ốc nhồi, cá bột, trùn quế đừng xây hồ xi măng làm gì bà con ơi! Ghé Bể Bạt Trọng Trung lấy ngay bể vuông mini kích thước một nhân một mét, cao nửa mét. Bể gồm bốn mét vuông bạt PVC ba lớp xanh bộ đội siêu bền, chịu nắng mưa tám đến mười năm. Sản phẩm tiết kiệm bảy mươi phần trăm chi phí, lắp đặt nhanh trong ba mươi phút, rốn xả đáy xả bùn siêu sạch không lo dịch bệnh. Bà con để lại bình luận hoặc số điện thoại, xưởng Bể Bạt Trọng Trung sẽ liên hệ tư vấn kích thước và gửi hàng tận nhà!",
+    "model_used": "gemini-3.6-flash",
+    "is_approved": true
+  }
+},
+{
+  "model": "videos.videorendered",
+  "pk": "3c4b53df-1e5d-4a96-901a-e312000df0e1",
+  "fields": {
+    "created_at": "2026-09-14T06:45:41.636Z",
+    "updated_at": "2026-09-14T06:58:28.269Z",
+    "campaign": null,
+    "script": "ed4f47d3-fcaf-4d98-a894-fb159d062c0d",
+    "title": "[Bể Bạt Trọng Trung] Mô hình chăn nuôi giá rẻ bằng bể bạt PVC",
+    "file": "outputs/remix_tiktok_1789368334_3798e6.mp4",
+    "audio_file": "audio/voice_1789368306_a27bca.mp3",
+    "duration": 37.032,
+    "slices_count": 7,
+    "voice_used": "vi-VN-NamMinhNeural",
+    "is_published": false,
+    "caption": "🐟 [BỂ BẠT TRỌNG TRUNG] MÔ HÌNH CHĂN NUÔI GIÁ RẺ BẰNG BỂ BẠT PVC\n✅ Bể bạt PVC 5 zem (0.5mm) siêu bền 3-5 năm - Tặng kèm van xả đáy tiện lợi\n📞 Đặt hàng (Sdt). 0353106446 và 0977348396\n🛒 Nhấp giỏ hàng góc dưới video để đặt mua trực tiếp tận xưởng!\n#luoibattrongtrung #bebatpvc #bebatnuoithuysan #beboichobe #videohangdoisong",
+    "hashtags": "#luoibattrongtrung #bebatpvc #bebatnuoithuysan #beboichobe #videohangdoisong"
+  }
+},
+{
+  "model": "videos.videorendered",
+  "pk": "8384df5c-f142-4401-9420-a89c589b60f2",
+  "fields": {
+    "created_at": "2026-09-13T08:22:29.645Z",
+    "updated_at": "2026-09-14T06:58:28.277Z",
+    "campaign": null,
+    "script": "306e7e1d-572f-48b7-8edd-637cb956b5c7",
+    "title": "[Bể Bạt Trọng Trung] Bể bạt Trọng Trung 5 zem nuôi thủy sản",
+    "file": "outputs/remix_tiktok_1789287745_e7c043.mp4",
+    "audio_file": "audio/voice_1789287727_5cbd23.mp3",
+    "duration": 32.904,
+    "slices_count": 7,
+    "voice_used": "vi-VN-NamMinhNeural",
+    "is_published": true,
+    "caption": "🐟 [BỂ BẠT TRỌNG TRUNG] BỂ BẠT TRỌNG TRUNG 5 ZEM NUÔI THỦY SẢN\n✅ Bể bạt PVC 5 zem (0.5mm) siêu bền 3-5 năm - Tặng kèm van xả đáy tiện lợi\n📞 Đặt hàng (Sdt). 0353106446 và 0977348396\n🛒 Nhấp giỏ hàng góc dưới video để đặt mua trực tiếp tận xưởng!\n#luoibattrongtrung #bebatpvc #bebatnuoithuysan #beboichobe #videohangdoisong",
+    "hashtags": "#luoibattrongtrung #bebatpvc #bebatnuoithuysan #beboichobe #videohangdoisong"
+  }
+},
+{
+  "model": "videos.videorendered",
+  "pk": "9527c0c0-a5f7-4f5f-becc-5438ed0daa41",
+  "fields": {
+    "created_at": "2026-09-14T06:45:57.462Z",
+    "updated_at": "2026-09-14T06:58:28.260Z",
+    "campaign": null,
+    "script": "74e7707d-6874-4a8f-a1ff-b03d16ba6d8b",
+    "title": "[Bể Bạt Trọng Trung] Bể bạt may sẵn đóng khoen - Tiện lợi, dễ dùng",
+    "file": "outputs/remix_tiktok_1789368352_3489bc.mp4",
+    "audio_file": "audio/voice_1789368318_6fe539.mp3",
+    "duration": 31.68,
+    "slices_count": 6,
+    "voice_used": "vi-VN-NamMinhNeural",
+    "is_published": false,
+    "caption": "🐟 [BỂ BẠT TRỌNG TRUNG] BỂ BẠT MAY SẴN ĐÓNG KHOEN - TIỆN LỢI, DỄ DÙNG\n✅ Bể bạt PVC 5 zem (0.5mm) siêu bền 3-5 năm - Tặng kèm van xả đáy tiện lợi\n📞 Đặt hàng (Sdt). 0353106446 và 0977348396\n🛒 Nhấp giỏ hàng góc dưới video để đặt mua trực tiếp tận xưởng!\n#luoibattrongtrung #bebatpvc #bebatnuoithuysan #beboichobe #videohangdoisong",
+    "hashtags": "#luoibattrongtrung #bebatpvc #bebatnuoithuysan #beboichobe #videohangdoisong"
+  }
+},
+{
+  "model": "videos.videoflow",
+  "pk": "520123ab-358d-4499-93a8-5aa00d1726ce",
+  "fields": {
+    "created_at": "2026-09-13T13:08:58.050Z",
+    "updated_at": "2026-09-13T13:09:41.558Z",
+    "name": "Test Flow Đi Ngủ Mini 15s",
+    "crawl_keyword": "bể bạt nuôi lươn thủy sản",
+    "crawl_count": 0,
+    "video_count": 1,
+    "duration_per_video": 15,
+    "sources_per_video": 3,
+    "keywords_list": "bể bạt nuôi cá",
+    "competitors_list": "",
+    "voice": "vi-VN-NamMinhNeural",
+    "status": "COMPLETED",
+    "created_videos_count": 1,
+    "log": "🚀 KHỞI ĐỘNG FLOW ĐI NGỦ: Mục tiêu 1 video (15s), trộn 3 clip/video.\n📦 Đã chuẩn bị 4 clip nguyên liệu trong kho. Chuyển sang giai đoạn Render...\n✅ Đã cook Video #1/1: Bể bạt PVC 5 zem chuyên dụng bể bạt (12.7s, trộn từ 3 clip, 3 lát cắt)\n🎉 HOÀN THÀNH TOÀN BỘ FLOW! Đã xuất xưởng 1/1 video chuẩn TikTok.\n"
+  }
+},
+{
+  "model": "videos.videoflow",
+  "pk": "6928b58f-fd71-42b4-99d2-782945505afc",
+  "fields": {
+    "created_at": "2026-09-13T13:17:31.893Z",
+    "updated_at": "2026-09-13T13:17:31.940Z",
+    "name": "Flow Đi Ngủ [5 Video 40s] - 13/9/2026",
+    "crawl_keyword": "bể bạt nuôi lươn thủy sản",
+    "crawl_count": 4,
+    "video_count": 5,
+    "duration_per_video": 40,
+    "sources_per_video": 4,
+    "keywords_list": "bể bạt nuôi cá\nbể bạt nuôi lươn không bùn\nbể bạt nuôi ốc bươu đen\nbể bạt pvc 5 zem chống thấm\nbể bạt may sẵn có van xả",
+    "competitors_list": "https://www.tiktok.com/@tongkhobatluoiminhkhang",
+    "voice": "vi-VN-HoaiMyNeural",
+    "status": "CRAWLING",
+    "created_videos_count": 0,
+    "log": "🚀 KHỞI ĐỘNG FLOW ĐI NGỦ: Mục tiêu 5 video (40s), trộn 4 clip/video.\n🔍 Cào video theo 5 từ khóa: bể bạt nuôi cá, bể bạt nuôi lươn không bùn, bể bạt nuôi ốc bươu đen, bể bạt pvc 5 zem chống thấm...\n"
+  }
+},
+{
+  "model": "videos.videoflow",
+  "pk": "9264877a-3a31-4dfc-8b84-a21e1154e66a",
+  "fields": {
+    "created_at": "2026-09-13T13:02:23.455Z",
+    "updated_at": "2026-09-13T13:05:39.031Z",
+    "name": "Flow Đi Ngủ - Bạt 5 Zem - 13/9/2026",
+    "crawl_keyword": "bể bạt nuôi lươn thủy sản 5 zem",
+    "crawl_count": 8,
+    "video_count": 3,
+    "duration_per_video": 40,
+    "sources_per_video": 3,
+    "keywords_list": "",
+    "competitors_list": "",
+    "voice": "vi-VN-NamMinhNeural",
+    "status": "RENDERING",
+    "created_videos_count": 2,
+    "log": "Bắt đầu cào 8 video theo từ khóa: bể bạt nuôi lươn thủy sản 5 zem\nThu thập thành công 7 clip từ kho. Chuyển sang giai đoạn Render...\n✅ Đã tạo Video #1/3: Bể bạt PVC 5 zem nuôi lươn không bù (7 lát cắt)\n✅ Đã tạo Video #2/3: Bể bạt PVC 5 zem nuôi lươn không bù (6 lát cắt)\n"
+  }
+},
+{
+  "model": "videos.videoflow",
+  "pk": "d3bb35cc-53d8-401a-9e24-f0b44a12f5d6",
+  "fields": {
+    "created_at": "2026-09-13T07:27:42.138Z",
+    "updated_at": "2026-09-13T07:28:52.315Z",
+    "name": "Flow Tự Động Đi Ngủ",
+    "crawl_keyword": "bể bạt nuôi lươn không bùn",
+    "crawl_count": 1,
+    "video_count": 1,
+    "duration_per_video": 40,
+    "sources_per_video": 3,
+    "keywords_list": "",
+    "competitors_list": "",
+    "voice": "vi-VN-NamMinhNeural",
+    "status": "COMPLETED",
+    "created_videos_count": 1,
+    "log": "Bắt đầu cào 1 video theo từ khóa: bể bạt nuôi lươn không bùn\nThu thập thành công 5 clip nguyên liệu. Chuyển sang giai đoạn Render...\n✅ Đã tạo Video #1/1: Bể 1x1x0.5m (12 lát cắt)\n🎉 HOÀN THÀNH TOÀN BỘ FLOW! Đã xuất xưởng 1 video 40s chuẩn TikTok.\n"
+  }
+},
+{
+  "model": "videos.videojob",
+  "pk": "0151c715-d967-4902-a644-bbc8d7b17587",
+  "fields": {
+    "created_at": "2026-09-14T02:29:33.488Z",
+    "updated_at": "2026-09-14T02:30:43.317Z",
+    "job_type": "CRAWL_COMPETITOR",
+    "title": "Cào kênh đối thủ @https: (5 clip)",
+    "status": "COMPLETED",
+    "progress": 100,
+    "progress_message": "Hoàn thành xuất sắc! Đã nạp 5 video mới vào kho (Đã vét sạch kênh đối thủ, bỏ qua 6 clip trùng).",
+    "params": {
+      "mode": "competitor",
+      "count": 5,
+      "channel_url": "https://vt.tiktok.com/ZSqHEY7fa/"
+    },
+    "result_data": {
+      "count": 5,
+      "video_ids": [
+        "77369a11-7219-42c9-9135-a1b97b1ffa14",
+        "2bdfb8be-0c2a-4d5c-bb0d-7d55f04c857c",
+        "e712c1a8-91bd-458c-b86e-eb8d572b6076",
+        "e9cec0a3-55dc-41bd-850c-2b324cddcf06",
+        "0604f207-c218-405b-9102-d9c72262791d"
+      ],
+      "skipped_duplicates": 6
+    },
+    "error_message": ""
+  }
+},
+{
+  "model": "videos.videojob",
+  "pk": "0531c0a0-a820-41cd-94da-baa7210226a3",
+  "fields": {
+    "created_at": "2026-09-14T07:02:18.631Z",
+    "updated_at": "2026-09-14T07:02:30.385Z",
+    "job_type": "CRAWL_COMPETITOR",
+    "title": "Cào kênh đối thủ @bebatthinhtheu (1000 clip)",
+    "status": "COMPLETED",
+    "progress": 100,
+    "progress_message": "Hoàn thành: Toàn bộ 34 video của Kênh đối thủ bebatthinhtheu ĐÃ CÓ trong kho của bạn (Chống trùng 100%).",
+    "params": {
+      "mode": "competitor",
+      "count": 1000,
+      "channel_url": "https://www.tiktok.com/@bebatthinhtheu"
+    },
+    "result_data": {
+      "count": 0,
+      "video_ids": [],
+      "skipped_duplicates": 34
+    },
+    "error_message": ""
+  }
+},
+{
+  "model": "videos.videojob",
+  "pk": "093295bb-8eb5-4122-8994-197811775097",
+  "fields": {
+    "created_at": "2026-09-14T02:39:28.402Z",
+    "updated_at": "2026-09-14T06:45:22.605Z",
+    "job_type": "CRAWL_COMPETITOR",
+    "title": "Test cào đối thủ",
+    "status": "COMPLETED",
+    "progress": 100,
+    "progress_message": "Hoàn thành xuất sắc: Kênh Kênh đối thủ bebatthinhtheu có tổng cộng 34 clip trên TikTok. Hệ thống đã vét sạch 100% kênh và nạp 6 video mới vào kho (Bỏ qua 28 clip đã có).",
+    "params": {
+      "mode": "competitor",
+      "count": 50,
+      "channel": "https://www.tiktok.com/@bebatthinhtheu"
+    },
+    "result_data": {
+      "count": 6,
+      "video_ids": [
+        "5af1d649-fa88-4892-bb16-bc7f6f2343e3",
+        "47956db2-3fe9-4fdb-9096-06dce039a468",
+        "3ddcd525-4b38-4821-a7ea-1c136bf8af0a",
+        "4b2e93ac-de22-4e28-8703-44c0c8b7d415",
+        "76edb512-1c6d-4f07-b9ea-7dc9996d565d",
+        "c8bf4c4e-55e1-48f4-878e-27f43c711f0b"
+      ],
+      "skipped_duplicates": 28
+    },
+    "error_message": ""
+  }
+},
+{
+  "model": "videos.videojob",
+  "pk": "0d4b0b5d-ba46-4282-a735-ab2e69400e55",
+  "fields": {
+    "created_at": "2026-09-14T02:26:07.944Z",
+    "updated_at": "2026-09-14T02:27:22.182Z",
+    "job_type": "CRAWL_COMPETITOR",
+    "title": "",
+    "status": "COMPLETED",
+    "progress": 100,
+    "progress_message": "Hoàn thành xuất sắc! Đã nạp 3 video mới vào kho (Đã vét sạch kênh đối thủ, bỏ qua 2 clip trùng).",
+    "params": {
+      "mode": "competitor",
+      "count": 3,
+      "channel_url": "https://vt.tiktok.com/ZSqHEY7fa/"
+    },
+    "result_data": {
+      "count": 3,
+      "video_ids": [
+        "9cd102dc-371e-468b-85ea-8c65f962b365",
+        "cf86442e-ff96-4669-99e4-5f53d9e5985e",
+        "288ba738-0f47-4ce6-88e1-a2403c000be6"
+      ],
+      "skipped_duplicates": 2
+    },
+    "error_message": ""
+  }
+},
+{
+  "model": "videos.videojob",
+  "pk": "5c3b4737-c76e-4139-872e-0a7d96ee9474",
+  "fields": {
+    "created_at": "2026-09-14T02:32:00.844Z",
+    "updated_at": "2026-09-14T02:33:48.562Z",
+    "job_type": "CRAWL_COMPETITOR",
+    "title": "Cào kênh đối thủ @bebatthinhtheu (1000 clip)",
+    "status": "COMPLETED",
+    "progress": 100,
+    "progress_message": "Hoàn thành xuất sắc! Đã nạp 8 video mới vào kho (Đã vét sạch kênh đối thủ, bỏ qua 9 clip trùng).",
+    "params": {
+      "mode": "competitor",
+      "count": 1000,
+      "channel_url": "https://www.tiktok.com/@bebatthinhtheu"
+    },
+    "result_data": {
+      "count": 8,
+      "video_ids": [
+        "6235a8e5-c659-49d9-bf6a-6f2ce2ff3d80",
+        "c2da8e44-346b-49f1-a1c9-a25b6ed83474",
+        "de23b1e7-1d71-46f1-85ea-2b53724d7f1c",
+        "f908dbbe-a3d6-41d6-99b5-8506f9e90448",
+        "a0b32149-e5e5-4e85-98ab-22b642e9c6c3",
+        "1c3d9082-a33b-4140-afc5-28c4655234b5",
+        "f59f3889-5436-407a-9efa-096d36f21b36",
+        "7dcd43cf-7c25-4dab-8971-628410bfabd0"
+      ],
+      "skipped_duplicates": 9
+    },
+    "error_message": ""
+  }
+},
+{
+  "model": "videos.videojob",
+  "pk": "7e1a7ee1-6116-456f-b0ec-5ba43ba28ca7",
+  "fields": {
+    "created_at": "2026-09-14T06:44:34.043Z",
+    "updated_at": "2026-09-14T06:45:57.467Z",
+    "job_type": "REMIX",
+    "title": "Tạo video: Bể bạt may sẵn đóng khoen - Tiện lợi, dễ dùng",
+    "status": "COMPLETED",
+    "progress": 100,
+    "progress_message": "Hoàn thành xuất sắc! Đã ghép 6 lát cắt mượt mà.",
+    "params": {
+      "topic": "Bể bạt may sẵn đóng khoen - Tiện lợi, dễ dùng",
+      "voice": "vi-VN-NamMinhNeural",
+      "video_ids": [
+        "de6e8e91-46df-43e3-b1e7-2ac50698b399",
+        "77369a11-7219-42c9-9135-a1b97b1ffa14",
+        "36d7818f-1cd5-4718-bd1c-bbcaecaebc48",
+        "80046006-5cdd-4a7c-818b-377a64ceeee6"
+      ],
+      "target_seconds": 40
+    },
+    "result_data": {
+      "file": "http://localhost:8000/media/outputs/remix_tiktok_1789368352_3489bc.mp4",
+      "title": "[Bể Bạt Trọng Trung] Bể bạt may sẵn đóng khoen - Tiện lợi, dễ dùng",
+      "caption": "🐟 BỂ BẠT MAY SẴN ĐÓNG KHOEN - TIỆN LỢI, DỄ DÙNG\n\n👉 Bể bạt PVC xanh bộ đội 2 lớp độ dày chuẩn 5 zem (0.5mm) của xưởng Bể Bạt Trọng Trung: Chất liệu dẻo dai, chống thấm nước tuyệt đối, chống rêu mốc, chịu nắng mưa ngoài trời suốt 3 đến 5 năm bền bỉ!\n🎁 ĐẶC BIỆT: Tặng kèm van rốn xả đáy tiện lợi, tự gom phân cặn xả nước chỉ trong 1 phút.\n📦 Đủ kích cỡ may sẵn đóng khoen chắc chắn, lắp đặt 30 phút là thả con giống cá, ốc, ếch, lươn được ngay!\n\n🛒 Bà con nhấp ngay tay vào giỏ hàng màu vàng ở góc dưới video để chọn kích thước và đặt mua trực tiếp tận xưởng nhé!\n\n#luoibattrongtrung #bebatpvc #bebatnuoithuysan #beboichobe #videohangdoisong",
+      "duration": 31.68,
+      "file_url": "http://localhost:8000/media/outputs/remix_tiktok_1789368352_3489bc.mp4",
+      "hashtags": "#luoibattrongtrung #bebatpvc #bebatnuoithuysan #beboichobe #videohangdoisong",
+      "rendered_id": "9527c0c0-a5f7-4f5f-becc-5438ed0daa41",
+      "slices_count": 6
+    },
+    "error_message": ""
+  }
+},
+{
+  "model": "videos.videojob",
+  "pk": "cc4ea943-ae30-4f8e-bfb0-c9c01124fdab",
+  "fields": {
+    "created_at": "2026-09-14T02:39:44.822Z",
+    "updated_at": "2026-09-14T06:45:31.584Z",
+    "job_type": "CRAWL_COMPETITOR",
+    "title": "Test cào đối thủ bebatthinhtheu",
+    "status": "COMPLETED",
+    "progress": 100,
+    "progress_message": "Hoàn thành xuất sắc: Kênh Kênh đối thủ bebatthinhtheu có tổng cộng 34 clip trên TikTok. Hệ thống đã vét sạch 100% kênh và nạp 6 video mới vào kho (Bỏ qua 28 clip đã có).",
+    "params": {
+      "mode": "competitor",
+      "count": 50,
+      "channel_url": "https://www.tiktok.com/@bebatthinhtheu"
+    },
+    "result_data": {
+      "count": 6,
+      "video_ids": [
+        "7a216243-28f5-4c5f-9a2f-a57a85253074",
+        "3f70f5e5-5a67-44a5-8a45-b00618ef3e54",
+        "8f172031-970c-4d0a-854a-b9a0f33e21f3",
+        "654264d2-8cdc-4f1b-a199-ed1fbd6899d9",
+        "d214e21a-a5a7-4ecf-becb-836fcb8c75a5",
+        "9291546e-5b79-43d1-9b54-65963ba57912"
+      ],
+      "skipped_duplicates": 28
+    },
+    "error_message": ""
+  }
+},
+{
+  "model": "videos.videojob",
+  "pk": "ccf247a7-f2a7-499c-8943-32df8ba187ea",
+  "fields": {
+    "created_at": "2026-09-14T02:36:55.542Z",
+    "updated_at": "2026-09-14T06:45:41.653Z",
+    "job_type": "REMIX",
+    "title": "Tạo video: Mô hình chăn nuôi giá rẻ bằng bể bạt PVC",
+    "status": "COMPLETED",
+    "progress": 100,
+    "progress_message": "Hoàn thành xuất sắc! Đã ghép 7 lát cắt mượt mà.",
+    "params": {
+      "topic": "Mô hình chăn nuôi giá rẻ bằng bể bạt PVC",
+      "voice": "vi-VN-NamMinhNeural",
+      "video_ids": [
+        "80046006-5cdd-4a7c-818b-377a64ceeee6",
+        "dcf4aa38-bac7-4cde-ac2f-c2456187d847",
+        "36d7818f-1cd5-4718-bd1c-bbcaecaebc48"
+      ],
+      "target_seconds": 40
+    },
+    "result_data": {
+      "file": "http://localhost:8000/media/outputs/remix_tiktok_1789368334_3798e6.mp4",
+      "title": "[Bể Bạt Trọng Trung] Mô hình chăn nuôi giá rẻ bằng bể bạt PVC",
+      "caption": "🐟 MÔ HÌNH CHĂN NUÔI GIÁ RẺ BẰNG BỂ BẠT PVC\n\n👉 Bể bạt PVC xanh bộ đội 2 lớp độ dày chuẩn 5 zem (0.5mm) của xưởng Bể Bạt Trọng Trung: Chất liệu dẻo dai, chống thấm nước tuyệt đối, chống rêu mốc, chịu nắng mưa ngoài trời suốt 3 đến 5 năm bền bỉ!\n🎁 ĐẶC BIỆT: Tặng kèm van rốn xả đáy tiện lợi, tự gom phân cặn xả nước chỉ trong 1 phút.\n📦 Đủ kích cỡ may sẵn đóng khoen chắc chắn, lắp đặt 30 phút là thả con giống cá, ốc, ếch, lươn được ngay!\n\n🛒 Bà con nhấp ngay tay vào giỏ hàng màu vàng ở góc dưới video để chọn kích thước và đặt mua trực tiếp tận xưởng nhé!\n\n#luoibattrongtrung #bebatpvc #bebatnuoithuysan #beboichobe #videohangdoisong",
+      "duration": 37.032,
+      "file_url": "http://localhost:8000/media/outputs/remix_tiktok_1789368334_3798e6.mp4",
+      "hashtags": "#luoibattrongtrung #bebatpvc #bebatnuoithuysan #beboichobe #videohangdoisong",
+      "rendered_id": "3c4b53df-1e5d-4a96-901a-e312000df0e1",
+      "slices_count": 7
+    },
+    "error_message": ""
+  }
+},
+{
+  "model": "products.product",
+  "pk": "00bbb3d4-245e-4886-8569-0a96d995d5e1",
+  "fields": {
+    "created_at": "2026-09-13T07:20:45.128Z",
+    "updated_at": "2026-09-13T13:37:14.942Z",
+    "name": "Bể Bạt 4x3x1m (30m2) - Bể Bạt Trọng Trung",
+    "code": "BT-4x3x1",
+    "category": "BE_CHU_NHAT",
+    "thickness": "0.5mm (Bạt PVC 2 lớp 5 zem xanh bộ đội)",
+    "dimensions": "4x3x1 (Dài 4.0m x Rộng 3.0m x Cao 1.0m)",
+    "volume_m3": 12.0,
+    "price": "0",
+    "description": "Bể bạt làm bể bơi mini cho bé hoặc nuôi cá thâm canh. Bạt PVC 2 lớp chống thấm, chống rách, độ bền ngoài trời 3-5 năm của xưởng Bể Bạt Trọng Trung.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": "04712b02-1251-4c74-870f-62d41f3b0fca",
+  "fields": {
+    "created_at": "2026-09-13T07:20:45.094Z",
+    "updated_at": "2026-09-13T13:37:14.887Z",
+    "name": "Bể Bạt 2x2x1m (16m2) - Bể Bạt Trọng Trung",
+    "code": "BT-2x2x1",
+    "category": "BE_TRON",
+    "thickness": "0.5mm (Bạt PVC 2 lớp 5 zem xanh bộ đội)",
+    "dimensions": "2x2x1 (Dài 2.0m x Rộng 2.0m x Cao 1.0m)",
+    "volume_m3": 4.0,
+    "price": "0",
+    "description": "Bể vuông dung tích 4m3, nuôi cá trê, cá lóc mau lớn. Bạt PVC 2 lớp chống thấm, chống rách, độ bền ngoài trời 3-5 năm của xưởng Bể Bạt Trọng Trung.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": "291df41d-6947-4f87-9249-58bfe3e6c6cf",
+  "fields": {
+    "created_at": "2026-09-13T07:20:44.975Z",
+    "updated_at": "2026-09-13T13:37:14.674Z",
+    "name": "Bể Bạt 1x1x0.5m (4m2) - Bể Bạt Trọng Trung",
+    "code": "BT-1x1x0_5",
+    "category": "BE_TRON",
+    "thickness": "0.5mm (Bạt PVC 2 lớp 5 zem xanh bộ đội)",
+    "dimensions": "1x1x0.5 (Dài 1.0m x Rộng 1.0m x Cao 0.5m)",
+    "volume_m3": 0.5,
+    "price": "0",
+    "description": "Bể vuông 1m2 mini, ươm ốc nhồi, cá bột, nuôi trùn quế. Bạt PVC 2 lớp chống thấm, chống rách, độ bền ngoài trời 3-5 năm của xưởng Bể Bạt Trọng Trung.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": "2e092454-e7e7-4b5b-9dfe-ddd9687a31c6",
+  "fields": {
+    "created_at": "2026-09-13T07:20:45.150Z",
+    "updated_at": "2026-09-13T13:37:14.982Z",
+    "name": "Bể Bạt 5x4x1m (42m2) - Bể Bạt Trọng Trung",
+    "code": "BT-5x4x1",
+    "category": "BE_CHU_NHAT",
+    "thickness": "0.5mm (Bạt PVC 2 lớp 5 zem xanh bộ đội)",
+    "dimensions": "5x4x1 (Dài 5.0m x Rộng 4.0m x Cao 1.0m)",
+    "volume_m3": 20.0,
+    "price": "0",
+    "description": "Bể bạt cỡ đại 20m3 nước cho trang trại nuôi cá chuyên nghiệp. Bạt PVC 2 lớp chống thấm, chống rách, độ bền ngoài trời 3-5 năm của xưởng Bể Bạt Trọng Trung.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": "39a5e7c7-503f-4c56-8ccc-426320249c74",
+  "fields": {
+    "created_at": "2026-09-13T07:20:45.045Z",
+    "updated_at": "2026-09-13T13:37:14.796Z",
+    "name": "Bể Bạt 2x1x0.7m (9m2) - Bể Bạt Trọng Trung",
+    "code": "BT-2x1x0_7",
+    "category": "BE_CHU_NHAT",
+    "thickness": "0.5mm (Bạt PVC 2 lớp 5 zem xanh bộ đội)",
+    "dimensions": "2x1x0.7 (Dài 2.0m x Rộng 1.0m x Cao 0.7m)",
+    "volume_m3": 1.4,
+    "price": "0",
+    "description": "Bể bạt cao 70cm nuôi lươn không bùn, cá trê. Bạt PVC 2 lớp chống thấm, chống rách, độ bền ngoài trời 3-5 năm của xưởng Bể Bạt Trọng Trung.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": "499ab60d-b77d-4f5c-9239-468bd0b401c7",
+  "fields": {
+    "created_at": "2026-09-13T07:20:45.028Z",
+    "updated_at": "2026-09-13T13:37:14.759Z",
+    "name": "Bể Bạt 4x2x0.5m (15m2) - Bể Bạt Trọng Trung",
+    "code": "BT-4x2x0_5",
+    "category": "BE_CHU_NHAT",
+    "thickness": "0.5mm (Bạt PVC 2 lớp 5 zem xanh bộ đội)",
+    "dimensions": "4x2x0.5 (Dài 4.0m x Rộng 2.0m x Cao 0.5m)",
+    "volume_m3": 4.0,
+    "price": "0",
+    "description": "Bể nuôi thương phẩm cỡ vừa, xả đáy sạch sẽ. Bạt PVC 2 lớp chống thấm, chống rách, độ bền ngoài trời 3-5 năm của xưởng Bể Bạt Trọng Trung.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": "61318d06-6e95-4313-9fc9-4dc35a355f12",
+  "fields": {
+    "created_at": "2026-09-13T07:20:45.159Z",
+    "updated_at": "2026-09-13T13:37:14.994Z",
+    "name": "Bể Bạt 6x4x1m (48m2) - Bể Bạt Trọng Trung",
+    "code": "BT-6x4x1",
+    "category": "BE_CHU_NHAT",
+    "thickness": "0.5mm (Bạt PVC 2 lớp 5 zem xanh bộ đội)",
+    "dimensions": "6x4x1 (Dài 6.0m x Rộng 4.0m x Cao 1.0m)",
+    "volume_m3": 24.0,
+    "price": "0",
+    "description": "Bể đại 24m3 nước, bền 8-10 năm ngoài trời. Bạt PVC 2 lớp chống thấm, chống rách, độ bền ngoài trời 3-5 năm của xưởng Bể Bạt Trọng Trung.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": "6642cb31-705f-40c3-9f15-8d92b53c03a9",
+  "fields": {
+    "created_at": "2026-09-13T07:20:44.992Z",
+    "updated_at": "2026-09-13T13:37:14.697Z",
+    "name": "Bể Bạt 1.5x1x0.5m (5m2) - Bể Bạt Trọng Trung",
+    "code": "BT-1_5x1x0_5",
+    "category": "BE_CHU_NHAT",
+    "thickness": "0.5mm (Bạt PVC 2 lớp 5 zem xanh bộ đội)",
+    "dimensions": "1.5x1x0.5 (Dài 1.5m x Rộng 1.0m x Cao 0.5m)",
+    "volume_m3": 0.75,
+    "price": "0",
+    "description": "Bể ươm giống gọn nhẹ, dễ di dời trong sân nhỏ. Bạt PVC 2 lớp chống thấm, chống rách, độ bền ngoài trời 3-5 năm của xưởng Bể Bạt Trọng Trung.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": "6ac4ed0e-7317-4d22-996d-e0bb362e3ef4",
+  "fields": {
+    "created_at": "2026-09-13T07:20:45.022Z",
+    "updated_at": "2026-09-13T13:37:14.738Z",
+    "name": "Bể Bạt 3x2x0.5m (12m2) - Bể Bạt Trọng Trung",
+    "code": "BT-3x2x0_5",
+    "category": "BE_CHU_NHAT",
+    "thickness": "0.5mm (Bạt PVC 2 lớp 5 zem xanh bộ đội)",
+    "dimensions": "3x2x0.5 (Dài 3.0m x Rộng 2.0m x Cao 0.5m)",
+    "volume_m3": 3.0,
+    "price": "0",
+    "description": "Bể chữ nhật 6m2, năng suất cao, kiểm soát nước cực dễ. Bạt PVC 2 lớp chống thấm, chống rách, độ bền ngoài trời 3-5 năm của xưởng Bể Bạt Trọng Trung.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": "75f8de62-c2bc-4e65-a900-e6ef4063713f",
+  "fields": {
+    "created_at": "2026-09-13T07:11:51.697Z",
+    "updated_at": "2026-09-13T07:11:51.698Z",
+    "name": "Bể Bạt PVC Chữ Nhật 2m x 5m x Cao 0.8m (Nuôi ốc bươu đen)",
+    "code": "BBCN-2X5M",
+    "category": "BE_CHU_NHAT",
+    "thickness": "5 zem (0.5mm) - Bạt PVC 3 lớp xanh bộ đội",
+    "dimensions": "Dài 5.0m x Rộng 2.0m x Cao 0.8m",
+    "volume_m3": 8.0,
+    "price": "2400000",
+    "description": "Thiết kế chữ nhật tận dụng tối đa diện tích sân vườn, bờ rào. Khung ống kẽm phi 27 chắc chắn, dễ lắp đặt và di dời.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": "7a678c87-b51e-420e-9a99-a0011a29f02e",
+  "fields": {
+    "created_at": "2026-09-13T07:20:45.001Z",
+    "updated_at": "2026-09-13T13:37:14.708Z",
+    "name": "Bể Bạt 2x1x0.5m (6m2) - Bể Bạt Trọng Trung",
+    "code": "BT-2x1x0_5",
+    "category": "BE_CHU_NHAT",
+    "thickness": "0.5mm (Bạt PVC 2 lớp 5 zem xanh bộ đội)",
+    "dimensions": "2x1x0.5 (Dài 2.0m x Rộng 1.0m x Cao 0.5m)",
+    "volume_m3": 1.0,
+    "price": "0",
+    "description": "Bể nuôi lươn giống, ốc bươu con, cá kiểng. Bạt PVC 2 lớp chống thấm, chống rách, độ bền ngoài trời 3-5 năm của xưởng Bể Bạt Trọng Trung.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": "83b0dfef-c6ae-42c8-ad80-aa534e425fe3",
+  "fields": {
+    "created_at": "2026-09-13T07:20:45.035Z",
+    "updated_at": "2026-09-13T13:37:14.777Z",
+    "name": "Bể Bạt 4x3x0.5m (20m2) - Bể Bạt Trọng Trung",
+    "code": "BT-4x3x0_5",
+    "category": "BE_CHU_NHAT",
+    "thickness": "0.5mm (Bạt PVC 2 lớp 5 zem xanh bộ đội)",
+    "dimensions": "4x3x0.5 (Dài 4.0m x Rộng 3.0m x Cao 0.5m)",
+    "volume_m3": 6.0,
+    "price": "0",
+    "description": "Bể nuôi ốc nhồi đẻ trứng và nuôi thương phẩm diện tích lớn. Bạt PVC 2 lớp chống thấm, chống rách, độ bền ngoài trời 3-5 năm của xưởng Bể Bạt Trọng Trung.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": "8691c891-1318-4f9e-8d8f-acff4726ec22",
+  "fields": {
+    "created_at": "2026-09-13T07:20:45.087Z",
+    "updated_at": "2026-09-13T13:37:14.875Z",
+    "name": "Bể Bạt 2x1x1m (12m2) - Bể Bạt Trọng Trung",
+    "code": "BT-2x1x1",
+    "category": "BE_CHU_NHAT",
+    "thickness": "0.5mm (Bạt PVC 2 lớp 5 zem xanh bộ đội)",
+    "dimensions": "2x1x1 (Dài 2.0m x Rộng 1.0m x Cao 1.0m)",
+    "volume_m3": 2.0,
+    "price": "0",
+    "description": "Bể chứa nước tưới tiêu hoặc nuôi cá nước sâu. Bạt PVC 2 lớp chống thấm, chống rách, độ bền ngoài trời 3-5 năm của xưởng Bể Bạt Trọng Trung.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": "9195cd49-c5a4-4fcf-8270-90a15d5bcff0",
+  "fields": {
+    "created_at": "2026-09-13T07:20:45.114Z",
+    "updated_at": "2026-09-13T13:37:14.910Z",
+    "name": "Bể Bạt 4x2x1m (24m2) - Bể Bạt Trọng Trung",
+    "code": "BT-4x2x1",
+    "category": "BE_CHU_NHAT",
+    "thickness": "0.5mm (Bạt PVC 2 lớp 5 zem xanh bộ đội)",
+    "dimensions": "4x2x1 (Dài 4.0m x Rộng 2.0m x Cao 1.0m)",
+    "volume_m3": 8.0,
+    "price": "0",
+    "description": "Bể 8m3 nước, nuôi cá chạch lấu, cá tai tượng. Bạt PVC 2 lớp chống thấm, chống rách, độ bền ngoài trời 3-5 năm của xưởng Bể Bạt Trọng Trung.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": "a5f528d5-8d22-4f42-9113-eeb8e70d89c6",
+  "fields": {
+    "created_at": "2026-09-13T07:11:51.691Z",
+    "updated_at": "2026-09-13T07:11:51.691Z",
+    "name": "Bể Bạt PVC Tròn D5m x H1.2m Xanh Bộ Đội (Nuôi cá chạch, cá trê)",
+    "code": "BBT-5M-H12M",
+    "category": "BE_TRON",
+    "thickness": "5 zem (0.5mm) - Bạt PVC 3 lớp xanh bộ đội",
+    "dimensions": "Đường kính 5.0m x Cao 1.2m",
+    "volume_m3": 23.5,
+    "price": "5900000",
+    "description": "Bể bạt tròn siêu dày, khung thép ống mạ kẽm chịu lực lớn, độ bền ngoài trời 8-10 năm. Rốn xả đáy phi 90mm xả bùn siêu sạch.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": "ab6435c0-80f3-4e4a-9a89-210749400589",
+  "fields": {
+    "created_at": "2026-09-13T07:20:45.121Z",
+    "updated_at": "2026-09-13T13:37:14.922Z",
+    "name": "Bể Bạt 5x2x1m (28m2) - Bể Bạt Trọng Trung",
+    "code": "BT-5x2x1",
+    "category": "BE_CHU_NHAT",
+    "thickness": "0.5mm (Bạt PVC 2 lớp 5 zem xanh bộ đội)",
+    "dimensions": "5x2x1 (Dài 5.0m x Rộng 2.0m x Cao 1.0m)",
+    "volume_m3": 10.0,
+    "price": "0",
+    "description": "Bể 10m3 nước, cực kỳ bền chắc với khung ống kẽm. Bạt PVC 2 lớp chống thấm, chống rách, độ bền ngoài trời 3-5 năm của xưởng Bể Bạt Trọng Trung.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": "b28ae469-3693-4a5d-bede-7f61ebdc69c0",
+  "fields": {
+    "created_at": "2026-09-13T07:20:45.137Z",
+    "updated_at": "2026-09-13T13:37:14.962Z",
+    "name": "Bể Bạt 5x3x1m (35m2) - Bể Bạt Trọng Trung",
+    "code": "BT-5x3x1",
+    "category": "BE_CHU_NHAT",
+    "thickness": "0.5mm (Bạt PVC 2 lớp 5 zem xanh bộ đội)",
+    "dimensions": "5x3x1 (Dài 5.0m x Rộng 3.0m x Cao 1.0m)",
+    "volume_m3": 15.0,
+    "price": "0",
+    "description": "Dung tích 15m3, giải pháp thay thế hoàn toàn hồ xi măng. Bạt PVC 2 lớp chống thấm, chống rách, độ bền ngoài trời 3-5 năm của xưởng Bể Bạt Trọng Trung.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": "b331d3a4-a35d-4981-910c-5f2819359490",
+  "fields": {
+    "created_at": "2026-09-13T07:20:45.054Z",
+    "updated_at": "2026-09-13T13:37:14.807Z",
+    "name": "Bể Bạt 2x2x0.7m (13m2) - Bể Bạt Trọng Trung",
+    "code": "BT-2x2x0_7",
+    "category": "BE_TRON",
+    "thickness": "0.5mm (Bạt PVC 2 lớp 5 zem xanh bộ đội)",
+    "dimensions": "2x2x0.7 (Dài 2.0m x Rộng 2.0m x Cao 0.7m)",
+    "volume_m3": 2.8,
+    "price": "0",
+    "description": "Bể vuông 2x2m cao 70cm, thành cao chống lươn bò ra ngoài. Bạt PVC 2 lớp chống thấm, chống rách, độ bền ngoài trời 3-5 năm của xưởng Bể Bạt Trọng Trung.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": "c77c84ac-86b4-4e41-b8f2-656f8a7dfcab",
+  "fields": {
+    "created_at": "2026-09-13T07:20:45.061Z",
+    "updated_at": "2026-09-13T13:37:14.818Z",
+    "name": "Bể Bạt 3x2x0.7m (16m2) - Bể Bạt Trọng Trung",
+    "code": "BT-3x2x0_7",
+    "category": "BE_CHU_NHAT",
+    "thickness": "0.5mm (Bạt PVC 2 lớp 5 zem xanh bộ đội)",
+    "dimensions": "3x2x0.7 (Dài 3.0m x Rộng 2.0m x Cao 0.7m)",
+    "volume_m3": 4.199999999999999,
+    "price": "0",
+    "description": "Kích thước vàng cho mô hình nuôi lươn không bùn quy mô hộ gia đình. Bạt PVC 2 lớp chống thấm, chống rách, độ bền ngoài trời 3-5 năm của xưởng Bể Bạt Trọng Trung.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": "cbf3bc77-5257-4909-84a1-1d79d5d2ee11",
+  "fields": {
+    "created_at": "2026-09-13T07:20:45.143Z",
+    "updated_at": "2026-09-13T13:37:14.974Z",
+    "name": "Bể Bạt 6x3x1m (40m2) - Bể Bạt Trọng Trung",
+    "code": "BT-6x3x1",
+    "category": "BE_CHU_NHAT",
+    "thickness": "0.5mm (Bạt PVC 2 lớp 5 zem xanh bộ đội)",
+    "dimensions": "6x3x1 (Dài 6.0m x Rộng 3.0m x Cao 1.0m)",
+    "volume_m3": 18.0,
+    "price": "0",
+    "description": "Bể lớn 18m3, tiết kiệm hơn 20 triệu so với xây hồ xi măng. Bạt PVC 2 lớp chống thấm, chống rách, độ bền ngoài trời 3-5 năm của xưởng Bể Bạt Trọng Trung.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": "cf6cf7af-4c33-4230-b8a7-4949c11749fe",
+  "fields": {
+    "created_at": "2026-09-13T07:20:45.070Z",
+    "updated_at": "2026-09-13T13:37:14.830Z",
+    "name": "Bể Bạt 4x2x0.7m (20m2) - Bể Bạt Trọng Trung",
+    "code": "BT-4x2x0_7",
+    "category": "BE_CHU_NHAT",
+    "thickness": "0.5mm (Bạt PVC 2 lớp 5 zem xanh bộ đội)",
+    "dimensions": "4x2x0.7 (Dài 4.0m x Rộng 2.0m x Cao 0.7m)",
+    "volume_m3": 5.6,
+    "price": "0",
+    "description": "Bể 8m2 mặt nước, nuôi 2.000 - 3.000 con lươn thương phẩm. Bạt PVC 2 lớp chống thấm, chống rách, độ bền ngoài trời 3-5 năm của xưởng Bể Bạt Trọng Trung.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": "dfa5ee09-90a3-4f0b-bb5c-d67b73033c6e",
+  "fields": {
+    "created_at": "2026-09-13T07:20:45.008Z",
+    "updated_at": "2026-09-13T13:37:14.719Z",
+    "name": "Bể Bạt 2x2x0.5m (9m2) - Bể Bạt Trọng Trung",
+    "code": "BT-2x2x0_5",
+    "category": "BE_TRON",
+    "thickness": "0.5mm (Bạt PVC 2 lớp 5 zem xanh bộ đội)",
+    "dimensions": "2x2x0.5 (Dài 2.0m x Rộng 2.0m x Cao 0.5m)",
+    "volume_m3": 2.0,
+    "price": "0",
+    "description": "Bể vuông 4m2 mặt nước nuôi lươn không bùn hoặc ốc nhồi. Bạt PVC 2 lớp chống thấm, chống rách, độ bền ngoài trời 3-5 năm của xưởng Bể Bạt Trọng Trung.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": "e12a31e9-bb70-49dd-b0eb-f80c036d6604",
+  "fields": {
+    "created_at": "2026-09-13T07:20:45.105Z",
+    "updated_at": "2026-09-13T13:37:14.899Z",
+    "name": "Bể Bạt 3x2x1m (20m2) - Bể Bạt Trọng Trung",
+    "code": "BT-3x2x1",
+    "category": "BE_CHU_NHAT",
+    "thickness": "0.5mm (Bạt PVC 2 lớp 5 zem xanh bộ đội)",
+    "dimensions": "3x2x1 (Dài 3.0m x Rộng 2.0m x Cao 1.0m)",
+    "volume_m3": 6.0,
+    "price": "0",
+    "description": "Bể nuôi thủy sản nước sâu 6m3, thành bạt chống rách. Bạt PVC 2 lớp chống thấm, chống rách, độ bền ngoài trời 3-5 năm của xưởng Bể Bạt Trọng Trung.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": "e9272b83-8744-47c8-8c1e-62da80bb183f",
+  "fields": {
+    "created_at": "2026-09-13T07:11:51.671Z",
+    "updated_at": "2026-09-13T07:11:51.671Z",
+    "name": "Bể Bạt PVC Tròn D3m x H1m Xanh Bộ Đội (Nuôi lươn, ốc nhồi)",
+    "code": "BBT-3M-H1M",
+    "category": "BE_TRON",
+    "thickness": "5 zem (0.5mm) - Bạt PVC 3 lớp xanh bộ đội",
+    "dimensions": "Đường kính 3.0m x Cao 1.0m",
+    "volume_m3": 7.0,
+    "price": "2850000",
+    "description": "Bể bạt tròn khung lưới thép mạ kẽm chống rỉ, tặng kèm rốn xả đáy 60mm. Chuyên dùng nuôi lươn không bùn và nuôi ốc nhồi đạt sản lượng cao.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": "f9d97238-f950-4214-8d56-3668b5eacabb",
+  "fields": {
+    "created_at": "2026-09-13T07:20:45.078Z",
+    "updated_at": "2026-09-13T13:37:14.852Z",
+    "name": "Bể Bạt 5x2x0.7m (23m2) - Bể Bạt Trọng Trung",
+    "code": "BT-5x2x0_7",
+    "category": "BE_CHU_NHAT",
+    "thickness": "0.5mm (Bạt PVC 2 lớp 5 zem xanh bộ đội)",
+    "dimensions": "5x2x0.7 (Dài 5.0m x Rộng 2.0m x Cao 0.7m)",
+    "volume_m3": 7.0,
+    "price": "0",
+    "description": "Bể dài 5m chuyên nghiệp, tối ưu chi phí khung kẽm. Bạt PVC 2 lớp chống thấm, chống rách, độ bền ngoài trời 3-5 năm của xưởng Bể Bạt Trọng Trung.",
+    "is_available": true
+  }
+},
+{
+  "model": "products.product",
+  "pk": "fe967c32-a3af-4124-91f0-7c9941867174",
+  "fields": {
+    "created_at": "2026-09-13T07:11:51.704Z",
+    "updated_at": "2026-09-13T07:11:51.704Z",
+    "name": "Bộ Rốn Xả Đáy Chuyên Dụng Bể Bạt Phi 60mm / 90mm",
+    "code": "PK-RON-XADAY",
+    "category": "PHU_KIEN",
+    "thickness": "5 zem (0.5mm) - Bạt PVC 3 lớp xanh bộ đội",
+    "dimensions": "Ống ren siết phi 60mm / 90mm kèm gioăng cao su đôi",
+    "volume_m3": 0.0,
+    "price": "180000",
+    "description": "Rốn xả đáy chống rò rỉ 100%, thiết kế âm đáy giúp gom cặn thức ăn và phân lươn, phân cá xả sạch trong 2 phút.",
+    "is_available": true
+  }
+}
+]
