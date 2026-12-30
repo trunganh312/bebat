@@ -52,6 +52,18 @@ Thumbs.db
 bin/temp/
 bin/ffmpeg.zip
 
+# Media & Database
+api/media/
+*.sqlite3
+*.db
+
 # OS Specific
 Desktop.ini
 $RECYCLE.BIN/
+
+
+# Dữ liệu cục bộ của từng máy (không đưa vào git để không lộ shop/token/video khi chia sẻ code)
+api/db.sqlite3
+api/db.sqlite3-journal
+api/media/*
+!api/media/.keep

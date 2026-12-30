@@ -100,4 +100,5 @@ HORIZONTAL_FLIP_CHANCE = 0.35
 
 DEFAULT_VOICE_MALE = "vi-VN-NamMinhNeural"
 DEFAULT_VOICE_FEMALE = "vi-VN-HoaiMyNeural"
-WORDS_PER_SECOND = 2.6
+WORDS_PER_SECOND = 3.6  # Tối ưu cho video ngắn TikTok: đọc nhanh, sôi nổi, cuốn hút
+DEFAULT_TTS_SPEED = 1.35  # Tốc độ đọc 1.35x (tăng 35% tốc độ, giữ nguyên cao độ giọng)

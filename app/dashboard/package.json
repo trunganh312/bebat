@@ -9,10 +9,12 @@
     "preview": "nuxt preview"
   },
   "dependencies": {
+    "@fontsource/be-vietnam-pro": "^6.0.1",
+    "@nuxtjs/tailwindcss": "^6.13.1",
+    "@xyflow/vue": "^2.1.0",
+    "lucide-vue-next": "^0.475.0",
     "nuxt": "^3.15.4",
     "vue": "^3.5.13",
-    "vue-router": "^4.5.0",
-    "@nuxtjs/tailwindcss": "^6.13.1",
-    "lucide-vue-next": "^0.475.0"
+    "vue-router": "^4.5.0"
   }
 }

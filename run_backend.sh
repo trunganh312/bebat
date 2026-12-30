@@ -1,5 +1,11 @@
 #!/bin/bash
 set -e
-echo "🚀 Đang khởi động Django Backend (API + Admin) tại http://localhost:8000..."
+PORT=${PORT:-8008}
 cd /home/ocg/workspace/bebat-platform/api
-.venv/bin/python manage.py runserver 0.0.0.0:8000
+
+# Tự động kiểm tra tính khả dụng và hạn dùng của Gemini API Key
+.venv/bin/python scripts/check_api_key.py || true
+
+echo "🚀 Đang khởi động Django Backend (API + Admin) tại http://localhost:${PORT}..."
+.venv/bin/python manage.py runserver 0.0.0.0:${PORT}
+

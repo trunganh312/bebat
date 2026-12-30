@@ -1,63 +1,100 @@
-# 🐟 Bebat Platform (Kiến trúc chuẩn Sendbyte Universe)
+# 🐟 Bebat Studio - Hệ Thống Video Automation & Đa Kênh Local (Zero-Docker)
 
-Hệ thống quản trị và xưởng sản xuất video ngắn tự động chuyên sâu cho ngành **Bể Bạt PVC Xanh Bộ Đội & Nuôi Trồng Thủy Sản** (Lươn không bùn, ốc nhồi, cá, tôm...).
+Phần mềm sản xuất video ngắn tự động (cắt lát, xáo trộn chống vi phạm bản quyền, lồng tiếng AI tiếng Việt, đăng đa kênh TikTok Shop / Shopee / Reels) chạy **100% CỤC BỘ TRÊN MÁY TÍNH CÁ NHÂN**.
+
+> **🎯 MỤC TIÊU THIẾT KẾ:**
+> - **Máy mới tinh nhận source code là chạy ngay**: Không cần cài Docker, không cần PostgreSQL, không cần Redis, không cần cài Node.js / pnpm.
+> - **Dữ liệu lưu 100% trên máy người dùng**: SQLite database (`api/db.sqlite3`) và thư mục `api/media/` lưu cục bộ, an toàn và bảo mật.
+> - **Khởi chạy 1-Click**: Click đúp vào file `BebatStudio.exe` hoặc `BebatStudio.bat` là mở giao diện dùng ngay.
+> - **Cấu hình AI siêu dễ**: Chỉ cần gắn API Key Gemini và Tên Model trực tiếp trên giao diện hoặc file `config.env`.
 
 ---
 
-## 🏗️ Kiến trúc Hệ thống (Chuẩn Enterprise)
+## 🏗️ Kiến Trúc Hệ Thống (Local Standalone)
 
 ```text
 bebat-platform/
-├── .devcontainer/
-│   └── docker-compose.yml     # PostgreSQL 16 (Port 5433) & Redis 7 (Port 6385)
-├── run_databases.sh           # Khởi chạy phân vùng DB Docker độc lập
-├── run_backend.sh             # Khởi chạy Django Backend
-├── run_frontends.sh           # Khởi chạy Nuxt 3 Frontend
-├── Makefile                   # Quản lý lệnh nhanh (make db, make api, make app)
+├── BebatStudio.exe            # 🚀 File chạy chính thức cho Windows (1-Click Run)
+├── BebatStudio.bat            # 🔄 Launcher dự phòng chạy tự động
+├── config.env                 # ⚙️ File cấu hình nhanh (API Key, Model, Port)
+├── desktop_app.py             # 🖥️ Runtime điều phối Backend + Frontend tĩnh + Cửa sổ Native
 │
-├── api/                       # DJANGO BACKEND & REST API (Port 8000)
-│   ├── bebat/                 # Settings, URLs, WSGI
-│   ├── apps/
-│   │   ├── core/              # Base UUID & TimeStamped models
-│   │   ├── videos/            # VideoRaw, VideoScript, VideoRendered, Remix Engine
-│   │   └── products/          # Bể bạt tròn, chữ nhật, rốn xả đáy, Customer leads
-│   ├── media/                 # inputs (Footage), outputs (Video remix), audio
-│   └── scripts/               # create_superuser, seed_products, sync_raw_videos
+├── api/                       # 🐍 BACKEND DJANGO (Port 8008)
+│   ├── db.sqlite3             # 🗄️ Database SQLite3 cục bộ (Tự động migrate & nạp dữ liệu mẫu)
+│   ├── media/                 # 📂 Lưu trữ video thô, video remix đã render, audio
+│   └── apps/                  # Core AI Client, Remix Engine, Edge-TTS, Products, Publishing
 │
 └── app/
-    └── dashboard/             # NUXT 3 DASHBOARD FRONTEND (Port 3000)
-        ├── layouts/           # Sidebar layout hiện đại
-        └── pages/
-            ├── index.vue      # Bảng điều khiển tổng quan
-            ├── factory.vue    # Xưởng cắt trộn video lách bản quyền
-            ├── footage.vue    # Quản lý kho clip bể bạt thực tế
-            └── products.vue   # Danh mục mẫu bể bạt & giá xưởng
+    └── dashboard/             # 🎨 NUXT 3 FRONTEND DASHBOARD
+        └── .output/public/    # ⚡ Bản build tĩnh SPA (Được Django phục vụ trực tiếp, Zero-Node)
 ```
 
 ---
 
-## 🚀 Hướng dẫn khởi chạy toàn bộ hệ thống
+## 🚀 Hướng Dẫn Sử Dụng (Dành Cho Máy Mới Tinh)
 
-### 1. Khởi động Database Docker (Phân vùng riêng)
-```bash
-cd /home/ocg/workspace/bebat-platform
-./run_databases.sh
-# Hoặc: make db
-```
-*Ghi chú:* PostgreSQL chạy trên cổng **5433** (DB: `bebat_db`, User: `bebat_user`), Redis chạy trên **6385**, hoàn toàn không xung đột với bất kỳ dự án nào khác.
+### Cách 1: Khởi Chạy 1-Click
+1. Mở thư mục dự án trên máy tính.
+2. Click đúp chuột vào file **`BebatStudio.exe`** (hoặc **`BebatStudio.bat`**).
+3. Ứng dụng sẽ tự động:
+   - Khởi tạo Database SQLite3 và nạp sẵn dữ liệu mẫu.
+   - Bật máy chủ cục bộ tại `http://localhost:8008`.
+   - Tự động mở cửa sổ phần mềm trên màn hình!
 
-### 2. Khởi động Django Backend (API & Admin)
-```bash
-./run_backend.sh
-# Hoặc: make api
-```
-- **REST API:** `http://localhost:8000/api/v1/`
-- **Django Admin:** `http://localhost:8000/admin/` (Tài khoản: `admin` / Mật khẩu: `admin`)
+---
 
-### 3. Khởi động Nuxt 3 Dashboard
-```bash
-./run_frontends.sh
-# Hoặc: make app
+## ⚙️ Cấu Hình API Key & Tên Model Gemini
+
+Bạn có thể cấu hình bằng 1 trong 2 cách sau:
+
+### Cách A: Cài đặt trực tiếp trên Giao Diện Web / App (Khuyên dùng)
+1. Khi giao diện phần mềm hiện lên, nhìn lên góc trên bên phải thanh điều hướng bấm vào nút **`⚡ Cài Đặt AI`**.
+2. Dán **Google Gemini API Key** của bạn (Lấy miễn phí tại: [Google AI Studio](https://aistudio.google.com/app/apikey)).
+3. Chọn hoặc gõ **Tên Model** bạn muốn dùng:
+   - `gemini-2.0-flash` *(Khuyên dùng — Siêu nhanh, thông minh & tối ưu nhất)*
+   - `gemini-1.5-flash` *(Tiết kiệm hạn ngạch, phản hồi tốt)*
+   - `gemini-1.5-pro` *(Suy luận sâu, văn phong đỉnh cao)*
+4. Bấm **`💾 Lưu & Kích Hoạt Ngay`**. Hệ thống sẽ tự động lưu vào máy và sẵn sàng hoạt động!
+
+### Cách B: Cấu hình qua file `config.env`
+Mở file `config.env` ở thư mục gốc bằng Notepad và điền thông tin:
+```ini
+# Google Gemini API Key
+GEMINI_API_KEY=AIzaSy...dien_key_vao_day
+
+# Tên Model Gemini
+GEMINI_MODEL=gemini-2.0-flash
+
+# Tốc độ đọc AI Voice (Mặc định 1.15x cho video ngắn)
+TTS_SPEED=1.15
 ```
-- **Giao diện Dashboard:** `http://localhost:3000`
-# bebat
+
+---
+
+## 🎙️ Giọng Đọc AI & Video Remix 100% Miễn Phí
+- Tích hợp sẵn động cơ **Microsoft Edge-TTS Neural**: Các giọng đọc chuẩn tiếng Việt như **Nam Minh**, **Hoài My** hoạt động trực tiếp, không tốn bất kỳ chi phí token nào.
+- Render video remix bằng **FFmpeg** cục bộ, tự động lách âm thanh và hình ảnh theo thuật toán XaoVideo Pro.
+
+---
+
+## 🛠️ Dành Cho Lập Trình Viên (Development Commands)
+
+Nếu bạn muốn chỉnh sửa giao diện hoặc thêm tính năng:
+
+- **Chạy ứng dụng Local:**
+  ```bash
+  python desktop_app.py
+  # Hoặc dùng make:
+  make desktop
+  ```
+
+- **Re-build lại giao diện Frontend tĩnh:**
+  ```bash
+  cd app/dashboard
+  pnpm generate
+  ```
+
+- **Đóng gói thành 1 file .EXE độc lập (PyInstaller):**
+  ```bash
+  python build_standalone_exe.py
+  ```

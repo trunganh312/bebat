@@ -246,7 +246,7 @@
     "created_at": "2026-09-13T07:41:22.090Z",
     "updated_at": "2026-09-13T07:41:22.090Z",
     "key": "GEMINI_API_KEY",
-    "value": "AQ.Ab8RN6LS_-sdNzbSSc2e-zpqexiDYs8GCaBMQhknhsPZCZgZHw",
+    "value": "THAY_GIA_TRI_CUA_BAN",
     "group": "API",
     "data_type": "STRING",
     "description": "Google Gemini API Key để tự động viết kịch bản video bán hàng",

@@ -9,10 +9,46 @@ class ProductCategory(models.TextChoices):
     KHAC = "KHAC", "Sản Phẩm Khác"
 
 
+class ProductLine(TimeStampedModel, UUIDModel):
+    """Dòng sản phẩm theo chất liệu trong một Shop (VD: Bạt PVC, Bạt HDPE)."""
+    profile = models.ForeignKey(
+        "core.BrandProfile",
+        on_delete=models.CASCADE,
+        related_name="product_lines",
+        verbose_name="Shop sở hữu",
+    )
+    name = models.CharField(max_length=80, verbose_name="Tên dòng (VD: Bạt PVC)")
+
+    class Meta:
+        verbose_name = "Dòng Sản Phẩm"
+        verbose_name_plural = "Dòng Sản Phẩm"
+        ordering = ["created_at"]
+        unique_together = ("profile", "name")
+
+    def __str__(self):
+        return self.name
+
+
 class Product(TimeStampedModel, UUIDModel):
-    """Danh mục sản phẩm Bể Bạt PVC của xưởng."""
-    name = models.CharField(max_length=255, verbose_name="Tên sản phẩm bể bạt")
-    code = models.CharField(max_length=50, unique=True, verbose_name="Mã sản phẩm")
+    """Danh mục sản phẩm của từng Shop / Môi trường."""
+    profile = models.ForeignKey(
+        "core.BrandProfile",
+        on_delete=models.CASCADE,
+        related_name="products",
+        null=True,
+        blank=True,
+        verbose_name="Môi trường / Shop sở hữu"
+    )
+    line = models.ForeignKey(
+        ProductLine,
+        on_delete=models.SET_NULL,
+        null=True,
+        blank=True,
+        related_name="products",
+        verbose_name="Dòng sản phẩm",
+    )
+    name = models.CharField(max_length=255, verbose_name="Tên sản phẩm")
+    code = models.CharField(max_length=50, verbose_name="Mã sản phẩm")
     category = models.CharField(max_length=30, choices=ProductCategory.choices, default=ProductCategory.BE_TRON, verbose_name="Loại bể")
     thickness = models.CharField(max_length=50, default="0.5mm (Bạt PVC 2 lớp 5 zem)", verbose_name="Độ dày bạt")
     dimensions = models.CharField(max_length=100, blank=True, verbose_name="Quy cách kích thước (VD: Đường kính 3m x Cao 1m)")
